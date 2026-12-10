@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "nature-and-purpose-of-business",
+  "name": "The nature and purpose of business: objectives and profit",
+  "group": "3.1",
+  "statements": [
+   "3.1.1"
+  ]
+ },
+ {
+  "slug": "business-forms",
+  "name": "Business forms: ownership, shares and liability",
+  "group": "3.1",
+  "statements": [
+   "3.1.2"
+  ]
+ },
+ {
+  "slug": "external-environment",
+  "name": "The external environment",
+  "group": "3.1",
+  "statements": [
+   "3.1.3"
+  ]
+ },
+ {
+  "slug": "management-and-leadership",
+  "name": "Management and leadership styles",
+  "group": "3.2",
+  "statements": [
+   "3.2.1"
+  ]
+ },
+ {
+  "slug": "management-decision-making",
+  "name": "Management decision making and decision trees",
+  "group": "3.2",
+  "statements": [
+   "3.2.2"
+  ]
+ },
+ {
+  "slug": "stakeholders",
+  "name": "Stakeholders",
+  "group": "3.2",
+  "statements": [
+   "3.2.3"
+  ]
+ },
+ {
+  "slug": "marketing-objectives",
+  "name": "Marketing objectives",
+  "group": "3.3",
+  "statements": [
+   "3.3.1"
+  ]
+ },
+ {
+  "slug": "markets-and-customers",
+  "name": "Markets and customers: market research and elasticity",
+  "group": "3.3",
+  "statements": [
+   "3.3.2"
+  ]
+ },
+ {
+  "slug": "segmentation-targeting-positioning",
+  "name": "Segmentation, targeting and positioning",
+  "group": "3.3",
+  "statements": [
+   "3.3.3"
+  ]
+ },
+ {
+  "slug": "marketing-mix",
+  "name": "The marketing mix",
+  "group": "3.3",
+  "statements": [
+   "3.3.4"
+  ]
+ },
+ {
+  "slug": "operational-objectives",
+  "name": "Operational objectives",
+  "group": "3.4",
+  "statements": [
+   "3.4.1"
+  ]
+ },
+ {
+  "slug": "operational-performance",
+  "name": "Operational performance: capacity, unit costs and productivity",
+  "group": "3.4",
+  "statements": [
+   "3.4.2"
+  ]
+ },
+ {
+  "slug": "efficiency-and-productivity",
+  "name": "Efficiency, productivity and lean production",
+  "group": "3.4",
+  "statements": [
+   "3.4.3"
+  ]
+ },
+ {
+  "slug": "quality",
+  "name": "Quality",
+  "group": "3.4",
+  "statements": [
+   "3.4.4"
+  ]
+ },
+ {
+  "slug": "inventory-and-supply-chains",
+  "name": "Inventory and supply chains",
+  "group": "3.4",
+  "statements": [
+   "3.4.5"
+  ]
+ },
+ {
+  "slug": "financial-objectives",
+  "name": "Financial objectives",
+  "group": "3.5",
+  "statements": [
+   "3.5.1"
+  ]
+ },
+ {
+  "slug": "financial-performance",
+  "name": "Financial performance: budgets, cash flow, break-even and profitability",
+  "group": "3.5",
+  "statements": [
+   "3.5.2"
+  ]
+ },
+ {
+  "slug": "sources-of-finance",
+  "name": "Sources of finance",
+  "group": "3.5",
+  "statements": [
+   "3.5.3"
+  ]
+ },
+ {
+  "slug": "cash-flow-and-profit",
+  "name": "Improving cash flow and profits",
+  "group": "3.5",
+  "statements": [
+   "3.5.4"
+  ]
+ },
+ {
+  "slug": "human-resource-objectives",
+  "name": "Human resource objectives",
+  "group": "3.6",
+  "statements": [
+   "3.6.1"
+  ]
+ },
+ {
+  "slug": "human-resource-performance",
+  "name": "Human resource performance: labour turnover and productivity",
+  "group": "3.6",
+  "statements": [
+   "3.6.2"
+  ]
+ },
+ {
+  "slug": "organisational-design",
+  "name": "Organisational design and human resource flow",
+  "group": "3.6",
+  "statements": [
+   "3.6.3"
+  ]
+ },
+ {
+  "slug": "motivation",
+  "name": "Motivation and engagement",
+  "group": "3.6",
+  "statements": [
+   "3.6.4"
+  ]
+ },
+ {
+  "slug": "employer-employee-relations",
+  "name": "Employer-employee relations",
+  "group": "3.6",
+  "statements": [
+   "3.6.5"
+  ]
+ },
+ {
+  "slug": "mission-objectives-and-strategy",
+  "name": "Mission, corporate objectives and strategy",
+  "group": "3.7",
+  "statements": [
+   "3.7.1"
+  ]
+ },
+ {
+  "slug": "financial-ratio-analysis",
+  "name": "Financial ratio analysis",
+  "group": "3.7",
+  "statements": [
+   "3.7.2"
+  ]
+ },
+ {
+  "slug": "overall-performance",
+  "name": "Overall performance: core competences, balanced scorecard and triple bottom line",
+  "group": "3.7",
+  "statements": [
+   "3.7.3"
+  ]
+ },
+ {
+  "slug": "political-and-legal-change",
+  "name": "Political and legal change",
+  "group": "3.7",
+  "statements": [
+   "3.7.4"
+  ]
+ },
+ {
+  "slug": "economic-change",
+  "name": "Economic change",
+  "group": "3.7",
+  "statements": [
+   "3.7.5"
+  ]
+ },
+ {
+  "slug": "social-and-technological-change",
+  "name": "Social and technological change",
+  "group": "3.7",
+  "statements": [
+   "3.7.6"
+  ]
+ },
+ {
+  "slug": "competitive-environment",
+  "name": "The competitive environment: Porter's five forces",
+  "group": "3.7",
+  "statements": [
+   "3.7.7"
+  ]
+ },
+ {
+  "slug": "investment-appraisal",
+  "name": "Investment appraisal",
+  "group": "3.7",
+  "statements": [
+   "3.7.8"
+  ]
+ },
+ {
+  "slug": "strategic-direction",
+  "name": "Strategic direction: Ansoff's matrix",
+  "group": "3.8",
+  "statements": [
+   "3.8.1"
+  ]
+ },
+ {
+  "slug": "strategic-positioning",
+  "name": "Strategic positioning: Porter and Bowman",
+  "group": "3.8",
+  "statements": [
+   "3.8.2"
+  ]
+ },
+ {
+  "slug": "change-in-scale",
+  "name": "Change in scale: growth, mergers and economies of scale",
+  "group": "3.9",
+  "statements": [
+   "3.9.1"
+  ]
+ },
+ {
+  "slug": "innovation",
+  "name": "Innovation",
+  "group": "3.9",
+  "statements": [
+   "3.9.2"
+  ]
+ },
+ {
+  "slug": "internationalisation",
+  "name": "Globalisation and internationalisation",
+  "group": "3.9",
+  "statements": [
+   "3.9.3"
+  ]
+ },
+ {
+  "slug": "digital-technology",
+  "name": "Digital technology",
+  "group": "3.9",
+  "statements": [
+   "3.9.4"
+  ]
+ },
+ {
+  "slug": "managing-change",
+  "name": "Managing change",
+  "group": "3.10",
+  "statements": [
+   "3.10.1"
+  ]
+ },
+ {
+  "slug": "organisational-culture",
+  "name": "Organisational culture",
+  "group": "3.10",
+  "statements": [
+   "3.10.2"
+  ]
+ },
+ {
+  "slug": "strategic-implementation",
+  "name": "Strategic implementation and network analysis",
+  "group": "3.10",
+  "statements": [
+   "3.10.3"
+  ]
+ },
+ {
+  "slug": "why-strategies-fail",
+  "name": "Why strategies fail",
+  "group": "3.10",
+  "statements": [
+   "3.10.4"
+  ]
+ }
+]

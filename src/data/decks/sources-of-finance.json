@@ -1,0 +1,48 @@
+{
+ "topic": "sources-of-finance",
+ "name": "Sources of finance",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Internal finance",
+   "definition": "Finance raised from within the business: owner's capital, retained profit and the sale of assets.",
+   "examiner": "No interest and no loss of control, but limited in amount, especially for a start-up."
+  },
+  {
+   "term": "Retained profit",
+   "definition": "Profit kept in the business after tax and dividends, rather than paid out to the owners.",
+   "examiner": "Only available to a business that has made a profit; using it has an opportunity cost for shareholders."
+  },
+  {
+   "term": "Share capital",
+   "definition": "Finance raised by selling shares in a limited company; shareholders become part-owners and may receive dividends.",
+   "examiner": "No repayment or interest, but ownership and control are diluted."
+  },
+  {
+   "term": "Venture capital",
+   "definition": "Finance from specialist investors who take a share of a risky business with high growth potential, often bringing expertise as well.",
+   "examiner": "The investor takes equity and usually wants a say in decisions."
+  },
+  {
+   "term": "Loan",
+   "definition": "A fixed sum borrowed, usually from a bank, repaid with interest over an agreed period.",
+   "examiner": "Suits long-term needs such as equipment. Interest must be paid whatever the profit, and security may be required."
+  },
+  {
+   "term": "Overdraft",
+   "definition": "A facility to spend more than is in the bank account, up to an agreed limit, with interest charged on the amount overdrawn.",
+   "examiner": "Short-term and flexible, for cash-flow gaps, not for buying long-term assets."
+  },
+  {
+   "term": "Trade credit",
+   "definition": "Buying goods from a supplier and paying later, typically after 30 to 90 days.",
+   "examiner": "Helps cash flow at no interest cost, but late payment can damage the relationship or lose discounts."
+  },
+  {
+   "term": "Crowdfunding",
+   "definition": "Raising finance from a large number of people, each contributing a small amount, usually through an online platform.",
+   "examiner": "Also works as market research and publicity; the target may not be reached and ideas are made public."
+  }
+ ]
+}

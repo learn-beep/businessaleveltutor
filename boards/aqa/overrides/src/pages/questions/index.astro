@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allTopics } from '../../lib/data';
+const groups = [['3.1', 'What is business?'], ['3.2', 'Managers, leadership and decision making'], ['3.3', 'Decision making to improve marketing performance'], ['3.4', 'Decision making to improve operational performance'], ['3.5', 'Decision making to improve financial performance'], ['3.6', 'Decision making to improve human resource performance'], ['3.7', 'Analysing the strategic position of a business (A level only)'], ['3.8', 'Choosing strategic direction (A level only)'], ['3.9', 'Strategic methods: how to pursue strategies (A level only)'], ['3.10', 'Managing strategic change (A level only)']].map(([c, t]) => [`${c} ${t}`, c]);
+const badge = ((c) => { const n = Number(c.split('.')[1]); return n <= 2 ? 1 : n <= 6 ? 2 : n === 7 ? 3 : 4; });
+---
+<Base title="AQA A-level Business questions by topic (every paper since 2017)" description="Every AQA Business past-paper question since 2017 sorted into the 42 subsections of the specification, each with mark schemes, examiners' comments and every 25-mark essay set." context="questions-index">
+  <h1>Questions by topic</h1>
+  <p>Every AQA AS and A-level Business past-paper question since June 2017, and the specimen papers, sorted into the 42 subsections of AQA's specification. Each topic page shows every question with its case material, mark scheme and the examiners' comment, every 25-mark essay set, and filters by paper, year and question type. Sections 3.1 to 3.6 were also the AS content; 3.7 to 3.10 are A level only.</p>
+  {groups.map(([h, key]) => (
+    <>
+      <h2 class="strand-head">{h}</h2>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.paper === key).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${badge(t.code)}`}>{t.code}</span> {t.parts} parts</span></a></li>)}
+      </ul>
+    </>
+  ))}
+  <h2>By question type</h2>
+  <p>Or work on a kind of question across every topic: <a href="/questions/type/multiple-choice/">multiple choice</a>, <a href="/questions/type/calculations/">calculations</a>, <a href="/questions/type/short-answer/">short answers</a>, <a href="/questions/type/extended-response/">9- to 24-mark levels-marked questions</a>, <a href="/questions/type/essays/">25-mark essays</a>.</p>
+</Base>

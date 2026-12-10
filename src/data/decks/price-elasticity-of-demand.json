@@ -1,0 +1,38 @@
+{
+ "topic": "price-elasticity-of-demand",
+ "name": "Price elasticity of demand",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Price elasticity of demand (PED)",
+   "definition": "A measure of the responsiveness of quantity demanded to a change in price: percentage change in quantity demanded divided by percentage change in price.",
+   "examiner": "Quantity goes on top. Writing the formula upside down is the most common way to lose all the marks."
+  },
+  {
+   "term": "Price elastic demand",
+   "definition": "Demand where the percentage change in quantity demanded is greater than the percentage change in price (PED numerically greater than 1).",
+   "examiner": "A price cut raises total revenue when demand is price elastic; a price rise lowers it."
+  },
+  {
+   "term": "Price inelastic demand",
+   "definition": "Demand where the percentage change in quantity demanded is smaller than the percentage change in price (PED between 0 and −1).",
+   "examiner": "A price rise raises total revenue when demand is price inelastic. Link this to the business's pricing decision."
+  },
+  {
+   "term": "Factors influencing PED",
+   "definition": "The availability of substitutes, the strength of the brand, whether the product is a necessity, the proportion of income spent on it and the time period.",
+   "examiner": "Pick the factor that fits the product in the extract and explain why it makes demand more or less sensitive to price."
+  },
+  {
+   "term": "PED and total revenue",
+   "definition": "If demand is price inelastic, price and total revenue move in the same direction; if it is price elastic, they move in opposite directions.",
+   "examiner": "Revenue is not profit. A top answer notes that costs and competitors' reactions also matter."
+  },
+  {
+   "term": "Interpreting a PED figure",
+   "definition": "The sign is negative because price and quantity demanded move in opposite directions; the size shows how responsive demand is. A PED of −0.4 means a 10% price rise cuts quantity demanded by 4%.",
+   "examiner": "When asked to interpret, say what the number means for this business, not just 'inelastic'."
+  }
+ ]
+}

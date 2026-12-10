@@ -1,0 +1,38 @@
+{
+ "topic": "financial-statements-and-ratio-analysis",
+ "name": "Financial statements and ratio analysis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Statement of comprehensive income",
+   "definition": "A financial statement showing a business's revenue, costs and profit or loss over a period, usually a year.",
+   "examiner": "Read down it: revenue, cost of sales, gross profit, other expenses, operating profit, then profit for the year."
+  },
+  {
+   "term": "Statement of financial position",
+   "definition": "A financial statement showing a business's assets, liabilities and capital at a point in time.",
+   "examiner": "It is a snapshot on one date; the figures may not be typical of the year."
+  },
+  {
+   "term": "Gearing ratio",
+   "definition": "Non-current liabilities ÷ capital employed × 100: the proportion of a business's long-term finance that comes from debt.",
+   "examiner": "Above 50% is usually called highly geared: more exposed to interest-rate rises, but the owners have kept control."
+  },
+  {
+   "term": "Return on capital employed (ROCE)",
+   "definition": "Operating profit ÷ capital employed × 100: the profit the business generates from the long-term capital invested in it.",
+   "examiner": "Compare it with previous years, competitors or the return from a safe alternative such as a savings account."
+  },
+  {
+   "term": "Capital employed",
+   "definition": "Total equity plus non-current liabilities: the long-term finance invested in the business.",
+   "examiner": "Needed for both gearing and ROCE; make sure you can find it on a statement of financial position."
+  },
+  {
+   "term": "Limitations of ratio analysis",
+   "definition": "Ratios use past data, depend on accounting choices, ignore qualitative factors and mean little without a comparison over time or with similar businesses.",
+   "examiner": "An evaluation point for almost any ratio question: say what else you would need to know."
+  }
+ ]
+}

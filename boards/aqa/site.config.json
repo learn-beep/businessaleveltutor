@@ -1,0 +1,22 @@
+{
+ "site": {
+  "name": "A-level Business Tutor",
+  "domain": "https://www.businessaleveltutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@businessaleveltutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "spec": "AQA A-level Business (7132) and AS (7131), specification version 2.0. June 2027 is the last 7132 exam series.",
+  "examYear": 2027,
+  "board": "aqa",
+  "boardName": "AQA"
+ },
+ "paperNames": {
+  "7132-1": "Paper 1",
+  "7132-2": "Paper 2",
+  "7132-3": "Paper 3",
+  "7131-1": "Paper 1",
+  "7131-2": "Paper 2"
+ }
+}

@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import QuestionCard from '../../../components/QuestionCard.astro';
+import { allQuestions } from '../../../lib/data';
+export function getStaticPaths() {
+  // [slug, matcher, title, intro]. A matcher is a format name, or "feature:<name>" for a feature flag from the bank.
+  const T = [
+    ['multiple-choice', 'Multiple choice', 'Multiple-choice questions', 'Every multiple-choice item from Section A of Paper 1 (fifteen a paper) and AS Paper 1 (ten a paper), with the answer behind the button. Where the examiners\' report names an item as easy or demanding, the difficulty is shown.'],
+    ['calculations', 'Calculation', 'Calculation questions', 'Every calculation: break-even and contribution, margins and ratios, elasticities, variances, labour turnover, capacity utilisation, decision trees, investment appraisal. Show the formula and the working: a correct method with an arithmetic slip still earns most of the marks.'],
+    ['short-answer', 'Short answer', 'Short-answer questions (2 to 6 marks)', 'The "explain" and short "analyse" questions in Section B of Paper 1 and at the start of the AS and Paper 2 questions. A point, its development and a link to the business in the question.'],
+    ['extended-response', 'Extended response', 'Levels-marked questions (9 to 24 marks)', 'The 9-mark "analyse" questions and the 12-, 16-, 20- and 24-mark evaluative questions from Papers 2 and 3 and the AS papers, each with the levels grid in its mark scheme. Analysis in context gets you into the middle levels; a supported judgement that answers the question set gets you to the top.'],
+    ['essays', 'Essay', '25-mark essays', 'Every essay from Sections C and D of Paper 1. Each section offers two titles and students answer one from each, so both of each pair are here.'],
+  ];
+  return T.map(([slug, matcher, title, intro]) => ({ params: { type: slug }, props: { slug, matcher, title, intro, others: T.filter((t) => t[0] !== slug) } }));
+}
+const { slug, matcher, title, intro, others } = Astro.props;
+const match = (q) => q.format === matcher;
+const qs = allQuestions.filter((q) => match(q) && !q.notCurrentSpec).sort((a, b) => b.year - a.year);
+const papers = [...new Set(qs.map((q) => q.paper))].sort();
+---
+<Base title={`${title}: AQA A-level Business past-paper questions`} description={`${qs.length} ${title.toLowerCase()} from AQA Business papers since 2017, with mark schemes and examiners' comments.`} context={`type:${slug}`}>
+  <h1>{title}</h1>
+  <p>{intro} {qs.length} questions.</p>
+  <p class="muted">Other types: {others.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t[0]}/`}>{t[2]}</a></>)}</p>
+  <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
+    <button class="chip" type="button" aria-pressed="true" data-filter="">All</button>
+    {papers.map((p) => <button class="chip" type="button" aria-pressed="false" data-filter={`paper:${p}`}>{p}</button>)}
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:AS">AS</button>
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:A level">A level</button>
+  </div><div class="count" id="count"></div></div>
+  {qs.map((q) => <div data-paper={q.paper}><QuestionCard q={q} showTopics={true} /></div>)}
+  <script>
+    const chips = document.querySelectorAll('.chip[data-filter]');
+    const wraps = document.querySelectorAll('[data-paper]');
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', 'false')); c.setAttribute('aria-pressed', 'true');
+      const [key, val] = (c.getAttribute('data-filter') || '').split(':');
+      wraps.forEach((w) => { const card = w.querySelector('.qcard'); const v = key === 'paper' ? w.dataset.paper : card.getAttribute('data-' + key); w.hidden = !!key && v !== val; });
+      document.getElementById('count').textContent = `Showing ${[...wraps].filter((w) => !w.hidden).length} of ${wraps.length}`;
+    }));
+  </script>
+</Base>

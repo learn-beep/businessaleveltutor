@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allQuestions, allTopics, topicByslug } from '../../lib/data';
+const qs = allQuestions.filter((q) => (q.features || []).includes('draw') && !q.notCurrentSpec).sort((a, b) => b.year - a.year);
+const byTopic = allTopics.map((t) => [t, qs.filter((q) => q.topics.includes(t.slug))]).filter(([, x]) => x.length).sort((a, b) => b[1].length - a[1].length);
+// The charts and diagrams the specification expects students to construct or read. Written by the site; to be checked by a tutor.
+const families = [
+  ['Break-even chart', 'break-even', 'Output on the horizontal axis, costs and revenue on the vertical. Fixed costs are a horizontal line, total costs start at fixed costs, total revenue starts at the origin. Mark the break-even point where total revenue crosses total costs, and the margin of safety between it and the actual output.'],
+  ['Decision tree', 'decision-trees', 'A square for each decision, a circle for each chance node, probabilities on the branches (they add to 1 at each node) and pay-offs at the ends. Expected value = the sum of each pay-off × its probability; net gain = expected value − the cost of that option. Show the working at each node.'],
+  ['Critical path network', 'critical-path-analysis', 'Nodes numbered left to right with the earliest start time (forward pass, take the largest) and latest finish time (backward pass, take the smallest). The critical path is the route where the two are equal; float = LFT − duration − EST.'],
+  ['Supply and demand diagram', 'demand-and-supply', 'Price and quantity axes, both curves, the original equilibrium, the shift (one curve only, in the right direction) and the new equilibrium price and quantity, each labelled.'],
+  ['Product life cycle and Boston Matrix', 'marketing-strategy', 'Sales against time through introduction, growth, maturity and decline (with extension strategies); market share against market growth for stars, cash cows, question marks and dogs. Usually read from an extract and used in an answer, not drawn for marks.'],
+  ['Market map', 'market-positioning', 'Two axes that matter in the market (for example price and quality), with each competitor plotted, to show a gap in the market or how a business is positioned.'],
+  ['Moving averages and scatter graphs', 'quantitative-sales-forecasting', 'A centred moving average plotted to show the trend, extrapolated to forecast; a scatter graph with a line of best fit to show correlation. State the limits of extrapolation in any evaluation.'],
+  ['Stock control diagram', 'stock-control', 'Stock level against time: maximum stock level, re-order level, lead time, minimum (buffer) stock and the re-order quantity. Be ready to read each off the diagram.'],
+];
+---
+<Base title="Edexcel A-level Business charts and diagrams: break-even, decision trees, critical path, supply and demand" description="Every Pearson Edexcel Business past-paper question that asks you to construct or draw a chart or diagram, by topic, with the mark scheme's own version behind the button, plus a checklist of the charts the specification expects: break-even, decision trees, critical path networks, supply and demand, stock control." context="diagrams" leadLine="Losing marks on a decision tree or a network for one wrong node? That is the quickest thing a tutor fixes.">
+  <h1>Charts and diagrams</h1>
+  <p>{qs.length} past-paper questions that ask you to construct, draw or complete a chart or diagram, by topic, each with the mark scheme's version behind the button. They are 4-mark questions marked point by point: correct plotting, labels and the answer read from the diagram each earn a mark, so a slip in one place does not lose everything if the working is shown.</p>
+  <h2>The charts you must be able to construct or read</h2>
+  <p class="muted">A checklist of the charts and diagrams on the specification, each linked to its topic's questions. Written by the site from the specification and mark schemes; to be checked by a tutor.</p>
+  <div class="table-wrap"><table><thead><tr><th>Chart or diagram</th><th>What the mark scheme looks for</th><th>Questions</th></tr></thead>
+  <tbody>{families.map(([name, slug, note]) => <tr><td><a href={`/questions/${slug}/`}>{name}</a></td><td>{note}</td><td>{qs.filter((q) => q.topics.includes(slug)).length ? <a href={`#${slug}`}>{qs.filter((q) => q.topics.includes(slug)).length} here</a> : <a href={`/questions/${slug}/`}>topic page</a>}</td></tr>)}</tbody></table></div>
+  <h2>Every chart and diagram question, by topic</h2>
+  {byTopic.map(([t, x]) => <section id={t.slug}><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({x.length})</span></h3>{x.map((q) => <QuestionCard q={q} />)}</section>)}
+</Base>

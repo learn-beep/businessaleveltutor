@@ -1,0 +1,32 @@
+{
+ "series": "Summer 2027",
+ "source": "AQA May/June 2027 A-level exam timetable and the 7132 key dates page. June 2027 is the final sitting of 7132",
+ "alevel": [
+  {
+   "code": "7132/1",
+   "name": "Paper 1: Business 1",
+   "date": "2027-05-13",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 100
+  },
+  {
+   "code": "7132/2",
+   "name": "Paper 2: Business 2",
+   "date": "2027-05-19",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 100
+  },
+  {
+   "code": "7132/3",
+   "name": "Paper 3: Business 3",
+   "date": "2027-06-08",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 100
+  }
+ ],
+ "as": [],
+ "asNote": "AS 7131 was last examined in June 2025. The new AS (7137) is first examined in June 2027 and is not covered here."
+}

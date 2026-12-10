@@ -1,0 +1,43 @@
+---
+import Base from '../../../layouts/Base.astro';
+import QuestionCard from '../../../components/QuestionCard.astro';
+import { allQuestions } from '../../../lib/data';
+export function getStaticPaths() {
+  // [slug, matcher, title, intro]. A matcher is a format name, or "feature:<name>" for a feature flag from the bank.
+  const T = [
+    ['definitions', 'Definition', 'Definition questions', 'The 2-mark "what is meant by" questions that open each AS question. A precise definition scores both marks; an example on its own scores one at most.'],
+    ['calculations', 'Calculation', 'Calculation questions', 'Every "calculate" question: break-even, contribution, margins and ratios, elasticities, variances, investment appraisal, moving averages. They are 4 marks each: show the formula and the working, because a correct method with an arithmetic slip still earns most of the marks.'],
+    ['diagrams', 'Diagram', 'Chart and diagram questions', 'Questions that ask you to construct or draw something: a break-even chart, a decision tree, a critical path network, a supply and demand diagram. Labels and correct plotting each earn marks.'],
+    ['short-answer', 'Short answer', '4-mark "explain" questions', 'The 4-mark "explain" questions: one mark for knowledge, two for applying it to the business in the extract, one for a developed reason or consequence. A generic answer that never mentions the business cannot score full marks.'],
+    ['extended-response', 'Extended response', '8-, 10- and 12-mark "assess" questions', 'Levels-marked "assess" questions, with the levels grid in each mark scheme. They need a chain of reasoning rooted in the extract, a counter-argument, and (for the top level) a judgement.'],
+    ['essays', 'Essay', '20-mark "evaluate" questions', 'Every 20-mark question set: the last part of each A-level question and Question 3 of the AS papers. Many give two options to choose between and ask for a justified recommendation.'],
+  ];
+  return T.map(([slug, matcher, title, intro]) => ({ params: { type: slug }, props: { slug, matcher, title, intro, others: T.filter((t) => t[0] !== slug) } }));
+}
+const { slug, matcher, title, intro, others } = Astro.props;
+const match = (q) => q.format === matcher;
+const qs = allQuestions.filter((q) => match(q) && !q.notCurrentSpec).sort((a, b) => b.year - a.year);
+const papers = [...new Set(qs.map((q) => q.paper))].sort();
+---
+<Base title={`${title}: Edexcel A-level Business past-paper questions`} description={`${qs.length} ${title.toLowerCase()} from Edexcel Business papers since 2016, with mark schemes and examiner comments.`} context={`type:${slug}`}>
+  <h1>{title}</h1>
+  <p>{intro} {qs.length} questions.</p>
+  <p class="muted">Other types: {others.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t[0]}/`}>{t[2]}</a></>)}</p>
+  <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
+    <button class="chip" type="button" aria-pressed="true" data-filter="">All</button>
+    {papers.map((p) => <button class="chip" type="button" aria-pressed="false" data-filter={`paper:${p}`}>{p}</button>)}
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:AS">AS</button>
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:A level">A level</button>
+  </div><div class="count" id="count"></div></div>
+  {qs.map((q) => <div data-paper={q.paper}><QuestionCard q={q} showTopics={true} /></div>)}
+  <script>
+    const chips = document.querySelectorAll('.chip[data-filter]');
+    const wraps = document.querySelectorAll('[data-paper]');
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', 'false')); c.setAttribute('aria-pressed', 'true');
+      const [key, val] = (c.getAttribute('data-filter') || '').split(':');
+      wraps.forEach((w) => { const card = w.querySelector('.qcard'); const v = key === 'paper' ? w.dataset.paper : card.getAttribute('data-' + key); w.hidden = !!key && v !== val; });
+      document.getElementById('count').textContent = `Showing ${[...wraps].filter((w) => !w.hidden).length} of ${wraps.length}`;
+    }));
+  </script>
+</Base>

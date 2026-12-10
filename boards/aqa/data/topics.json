@@ -1,0 +1,1389 @@
+[
+{
+"slug": "nature-and-purpose-of-business",
+"name": "The nature and purpose of business: objectives and profit",
+"group": "3.1",
+"strand": "3.1",
+"paper": "3.1",
+"code": "3.1",
+"option": null,
+"statements": [
+"3.1.1"
+],
+"statementText": {
+"3.1.1": "Understanding the nature and purpose of business: Why businesses exist; The relationship between mission and objectives; Why businesses set objectives; The measurement and importance of profit"
+},
+"statementShort": {
+"3.1.1": "Understanding the nature and purpose of business"
+},
+"asStatements": [
+"3.1.1"
+],
+"levels": {
+"3.1.1": "AS & A level"
+},
+"parts": 19,
+"marks": 97,
+"essays": 0,
+"mcq": 7,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "business-forms",
+"name": "Business forms: ownership, shares and liability",
+"group": "3.1",
+"strand": "3.1",
+"paper": "3.1",
+"code": "3.1",
+"option": null,
+"statements": [
+"3.1.2"
+],
+"statementText": {
+"3.1.2": "Understanding different business forms: Reasons for choosing different forms of business and for changing business form; The role of shareholders and why they invest; Influences on share price and the significance of share price changes; The effects of ownership on mission and objectives"
+},
+"statementShort": {
+"3.1.2": "Understanding different business forms"
+},
+"asStatements": [
+"3.1.2"
+],
+"levels": {
+"3.1.2": "AS & A level"
+},
+"parts": 34,
+"marks": 240,
+"essays": 1,
+"mcq": 9,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "external-environment",
+"name": "The external environment",
+"group": "3.1",
+"strand": "3.1",
+"paper": "3.1",
+"code": "3.1",
+"option": null,
+"statements": [
+"3.1.3"
+],
+"statementText": {
+"3.1.3": "Understanding that businesses operate within an external environment: How the external environment can affect costs and demand"
+},
+"statementShort": {
+"3.1.3": "Understanding that businesses operate within an external environment"
+},
+"asStatements": [
+"3.1.3"
+],
+"levels": {
+"3.1.3": "AS & A level"
+},
+"parts": 13,
+"marks": 114,
+"essays": 0,
+"mcq": 3,
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "management-and-leadership",
+"name": "Management and leadership styles",
+"group": "3.2",
+"strand": "3.2",
+"paper": "3.2",
+"code": "3.2",
+"option": null,
+"statements": [
+"3.2.1"
+],
+"statementText": {
+"3.2.1": "Understanding management, leadership and decision making: The distinction between management and leadership; Types of management and leadership styles and influences on these; The effectiveness of different styles of management and leadership"
+},
+"statementShort": {
+"3.2.1": "Understanding management, leadership and decision making"
+},
+"asStatements": [
+"3.2.1"
+],
+"levels": {
+"3.2.1": "AS & A level"
+},
+"parts": 22,
+"marks": 179,
+"essays": 0,
+"mcq": 7,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "management-decision-making",
+"name": "Management decision making and decision trees",
+"group": "3.2",
+"strand": "3.2",
+"paper": "3.2",
+"code": "3.2",
+"option": null,
+"statements": [
+"3.2.2"
+],
+"statementText": {
+"3.2.2": "Understanding management decision making: The value of decision making based on data (scientific decision making) and on intuition; Influences on decision making"
+},
+"statementShort": {
+"3.2.2": "Understanding management decision making"
+},
+"asStatements": [
+"3.2.2"
+],
+"levels": {
+"3.2.2": "AS & A level"
+},
+"parts": 26,
+"marks": 268,
+"essays": 2,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "stakeholders",
+"name": "Stakeholders",
+"group": "3.2",
+"strand": "3.2",
+"paper": "3.2",
+"code": "3.2",
+"option": null,
+"statements": [
+"3.2.3"
+],
+"statementText": {
+"3.2.3": "Understanding the role and importance of stakeholders: The need to consider stakeholder needs when making decisions; Stakeholder needs and the possible overlap and conflict of these needs; How to manage the relationship with different stakeholders"
+},
+"statementShort": {
+"3.2.3": "Understanding the role and importance of stakeholders"
+},
+"asStatements": [
+"3.2.3"
+],
+"levels": {
+"3.2.3": "AS & A level"
+},
+"parts": 15,
+"marks": 165,
+"essays": 2,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "marketing-objectives",
+"name": "Marketing objectives",
+"group": "3.3",
+"strand": "3.3",
+"paper": "3.3",
+"code": "3.3",
+"option": null,
+"statements": [
+"3.3.1"
+],
+"statementText": {
+"3.3.1": "Setting marketing objectives: The value of setting marketing objectives"
+},
+"statementShort": {
+"3.3.1": "Setting marketing objectives"
+},
+"asStatements": [
+"3.3.1"
+],
+"levels": {
+"3.3.1": "AS & A level"
+},
+"parts": 4,
+"marks": 37,
+"essays": 0,
+"mcq": 0,
+"papers": [
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "markets-and-customers",
+"name": "Markets and customers: market research and elasticity",
+"group": "3.3",
+"strand": "3.3",
+"paper": "3.3",
+"code": "3.3",
+"option": null,
+"statements": [
+"3.3.2"
+],
+"statementText": {
+"3.3.2": "Understanding markets and customers: The value of primary and secondary marketing research; The value of sampling; The interpretation of marketing data; The interpretation of price and income elasticity of demand data; The value of the concepts of price and income elasticity of demand to marketing decision makers; The use of data in marketing decision making and planning"
+},
+"statementShort": {
+"3.3.2": "Understanding markets and customers"
+},
+"asStatements": [
+"3.3.2"
+],
+"levels": {
+"3.3.2": "AS & A level"
+},
+"parts": 70,
+"marks": 406,
+"essays": 1,
+"mcq": 25,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "segmentation-targeting-positioning",
+"name": "Segmentation, targeting and positioning",
+"group": "3.3",
+"strand": "3.3",
+"paper": "3.3",
+"code": "3.3",
+"option": null,
+"statements": [
+"3.3.3"
+],
+"statementText": {
+"3.3.3": "Making marketing decisions: segmentation, targeting, positioning: The process and value of segmentation, targeting and positioning; Influences on choosing a target market and positioning"
+},
+"statementShort": {
+"3.3.3": "Making marketing decisions: segmentation, targeting, positioning"
+},
+"asStatements": [
+"3.3.3"
+],
+"levels": {
+"3.3.3": "AS & A level"
+},
+"parts": 21,
+"marks": 208,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "marketing-mix",
+"name": "The marketing mix",
+"group": "3.3",
+"strand": "3.3",
+"paper": "3.3",
+"code": "3.3",
+"option": null,
+"statements": [
+"3.3.4"
+],
+"statementText": {
+"3.3.4": "Making marketing decisions: using the marketing mix: The elements of the marketing mix (7Ps); The influences on and effects of changes in the elements of the marketing mix; Product decisions; Pricing decisions; Decisions about the promotional mix; Distribution (place) decisions; Decisions relating to other elements of the marketing mix: people, process and physical environment; The importance of and influences on an integrated marketing mix; Understanding the value of digital marketing and e-commerce"
+},
+"statementShort": {
+"3.3.4": "Making marketing decisions: using the marketing mix"
+},
+"asStatements": [
+"3.3.4"
+],
+"levels": {
+"3.3.4": "AS & A level"
+},
+"parts": 52,
+"marks": 605,
+"essays": 6,
+"mcq": 12,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "operational-objectives",
+"name": "Operational objectives",
+"group": "3.4",
+"strand": "3.4",
+"paper": "3.4",
+"code": "3.4",
+"option": null,
+"statements": [
+"3.4.1"
+],
+"statementText": {
+"3.4.1": "Setting operational objectives: The value of setting operational objectives"
+},
+"statementShort": {
+"3.4.1": "Setting operational objectives"
+},
+"asStatements": [
+"3.4.1"
+],
+"levels": {
+"3.4.1": "AS & A level"
+},
+"parts": 10,
+"marks": 85,
+"essays": 1,
+"mcq": 4,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "operational-performance",
+"name": "Operational performance: capacity, unit costs and productivity",
+"group": "3.4",
+"strand": "3.4",
+"paper": "3.4",
+"code": "3.4",
+"option": null,
+"statements": [
+"3.4.2"
+],
+"statementText": {
+"3.4.2": "Analysing operational performance: The interpretation, calculation and use of operations data in operational decision making and planning"
+},
+"statementShort": {
+"3.4.2": "Analysing operational performance"
+},
+"asStatements": [
+"3.4.2"
+],
+"levels": {
+"3.4.2": "AS & A level"
+},
+"parts": 24,
+"marks": 182,
+"essays": 3,
+"mcq": 9,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "efficiency-and-productivity",
+"name": "Efficiency, productivity and lean production",
+"group": "3.4",
+"strand": "3.4",
+"paper": "3.4",
+"code": "3.4",
+"option": null,
+"statements": [
+"3.4.3"
+],
+"statementText": {
+"3.4.3": "Making operational decisions to improve performance: increasing efficiency and productivity: The importance of capacity; The importance of efficiency and labour productivity; The benefits and difficulties of lean production; How to choose the optimal mix of resources; How to use technology to improve operational efficiency"
+},
+"statementShort": {
+"3.4.3": "Making operational decisions to improve performance: increasing efficiency and productivity"
+},
+"asStatements": [
+"3.4.3"
+],
+"levels": {
+"3.4.3": "AS & A level"
+},
+"parts": 37,
+"marks": 341,
+"essays": 2,
+"mcq": 12,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "quality",
+"name": "Quality",
+"group": "3.4",
+"strand": "3.4",
+"paper": "3.4",
+"code": "3.4",
+"option": null,
+"statements": [
+"3.4.4"
+],
+"statementText": {
+"3.4.4": "Making operational decisions to improve performance: improving quality: Methods of improving quality; The benefits and difficulties of improving quality; The consequences of poor quality"
+},
+"statementShort": {
+"3.4.4": "Making operational decisions to improve performance: improving quality"
+},
+"asStatements": [
+"3.4.4"
+],
+"levels": {
+"3.4.4": "AS & A level"
+},
+"parts": 13,
+"marks": 130,
+"essays": 2,
+"mcq": 3,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "inventory-and-supply-chains",
+"name": "Inventory and supply chains",
+"group": "3.4",
+"strand": "3.4",
+"paper": "3.4",
+"code": "3.4",
+"option": null,
+"statements": [
+"3.4.5"
+],
+"statementText": {
+"3.4.5": "Making operational decisions to improve performance: managing inventory and supply chains: How to manage supply to match demand and the value of doing so; Influences on the amount of inventory held; Influences on the choice of suppliers; How to manage the supply chain effectively and efficiently and the value of this; The value of outsourcing"
+},
+"statementShort": {
+"3.4.5": "Making operational decisions to improve performance: managing inventory and supply chains"
+},
+"asStatements": [
+"3.4.5"
+],
+"levels": {
+"3.4.5": "AS & A level"
+},
+"parts": 37,
+"marks": 273,
+"essays": 1,
+"mcq": 11,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "financial-objectives",
+"name": "Financial objectives",
+"group": "3.5",
+"strand": "3.5",
+"paper": "3.5",
+"code": "3.5",
+"option": null,
+"statements": [
+"3.5.1"
+],
+"statementText": {
+"3.5.1": "Setting financial objectives: The value of setting financial objectives; The distinction between cash flow and profit; The distinction between gross profit, operating profit and profit for the year"
+},
+"statementShort": {
+"3.5.1": "Setting financial objectives"
+},
+"asStatements": [
+"3.5.1"
+],
+"levels": {
+"3.5.1": "AS & A level"
+},
+"parts": 15,
+"marks": 115,
+"essays": 1,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "financial-performance",
+"name": "Financial performance: budgets, cash flow, break-even and profitability",
+"group": "3.5",
+"strand": "3.5",
+"paper": "3.5",
+"code": "3.5",
+"option": null,
+"statements": [
+"3.5.2"
+],
+"statementText": {
+"3.5.2": "Analysing financial performance: How to construct and analyse budgets and cash flow forecasts; The value of budgeting; How to construct and interpret break-even charts; How to calculate and illustrate on a break-even chart the effects of changes in price, output and cost; The value of break-even analysis; How to analyse profitability; How to analyse timings of cash inflows and outflows; The use of data for financial decision making and planning"
+},
+"statementShort": {
+"3.5.2": "Analysing financial performance"
+},
+"asStatements": [
+"3.5.2"
+],
+"levels": {
+"3.5.2": "AS & A level"
+},
+"parts": 70,
+"marks": 414,
+"essays": 1,
+"mcq": 20,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "sources-of-finance",
+"name": "Sources of finance",
+"group": "3.5",
+"strand": "3.5",
+"paper": "3.5",
+"code": "3.5",
+"option": null,
+"statements": [
+"3.5.3"
+],
+"statementText": {
+"3.5.3": "Making financial decisions: sources of finance: Internal and external sources of finance; Advantages and disadvantages of different sources of finance for short- and long-term uses"
+},
+"statementShort": {
+"3.5.3": "Making financial decisions: sources of finance"
+},
+"asStatements": [
+"3.5.3"
+],
+"levels": {
+"3.5.3": "AS & A level"
+},
+"parts": 21,
+"marks": 209,
+"essays": 0,
+"mcq": 4,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "cash-flow-and-profit",
+"name": "Improving cash flow and profits",
+"group": "3.5",
+"strand": "3.5",
+"paper": "3.5",
+"code": "3.5",
+"option": null,
+"statements": [
+"3.5.4"
+],
+"statementText": {
+"3.5.4": "Making financial decisions: improving cash flow and profits: Methods of improving cash flow; Methods of improving profits and profitability; Difficulties improving cash flow and profit"
+},
+"statementShort": {
+"3.5.4": "Making financial decisions: improving cash flow and profits"
+},
+"asStatements": [
+"3.5.4"
+],
+"levels": {
+"3.5.4": "AS & A level"
+},
+"parts": 20,
+"marks": 237,
+"essays": 1,
+"mcq": 2,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "human-resource-objectives",
+"name": "Human resource objectives",
+"group": "3.6",
+"strand": "3.6",
+"paper": "3.6",
+"code": "3.6",
+"option": null,
+"statements": [
+"3.6.1"
+],
+"statementText": {
+"3.6.1": "Setting human resource objectives: The value of setting human resource objectives; Methods of achieving human resource objectives"
+},
+"statementShort": {
+"3.6.1": "Setting human resource objectives"
+},
+"asStatements": [
+"3.6.1"
+],
+"levels": {
+"3.6.1": "AS & A level"
+},
+"parts": 12,
+"marks": 141,
+"essays": 1,
+"mcq": 1,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "human-resource-performance",
+"name": "Human resource performance: labour turnover and productivity",
+"group": "3.6",
+"strand": "3.6",
+"paper": "3.6",
+"code": "3.6",
+"option": null,
+"statements": [
+"3.6.2"
+],
+"statementText": {
+"3.6.2": "Analysing human resource performance: Calculating and interpreting human resource data; The use of data for human resource decision making and planning"
+},
+"statementShort": {
+"3.6.2": "Analysing human resource performance"
+},
+"asStatements": [
+"3.6.2"
+],
+"levels": {
+"3.6.2": "AS & A level"
+},
+"parts": 29,
+"marks": 192,
+"essays": 0,
+"mcq": 7,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "organisational-design",
+"name": "Organisational design and human resource flow",
+"group": "3.6",
+"strand": "3.6",
+"paper": "3.6",
+"code": "3.6",
+"option": null,
+"statements": [
+"3.6.3"
+],
+"statementText": {
+"3.6.3": "Making human resource decisions: improving organisational design and managing the human resource flow: Models of organisational structure; Influences on organisational design; The value of changing organisational design; How managing the human resource flow helps meet human resource objectives"
+},
+"statementShort": {
+"3.6.3": "Making human resource decisions: improving organisational design and managing the human resource flow"
+},
+"asStatements": [
+"3.6.3"
+],
+"levels": {
+"3.6.3": "AS & A level"
+},
+"parts": 29,
+"marks": 300,
+"essays": 3,
+"mcq": 4,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "motivation",
+"name": "Motivation and engagement",
+"group": "3.6",
+"strand": "3.6",
+"paper": "3.6",
+"code": "3.6",
+"option": null,
+"statements": [
+"3.6.4"
+],
+"statementText": {
+"3.6.4": "Making human resource decisions: improving motivation and engagement: The benefits of motivated and engaged employees; How to improve employee engagement and motivation; Influences on the choice and assessment of the effectiveness of financial and non-financial methods of motivating employees"
+},
+"statementShort": {
+"3.6.4": "Making human resource decisions: improving motivation and engagement"
+},
+"asStatements": [
+"3.6.4"
+],
+"levels": {
+"3.6.4": "AS & A level"
+},
+"parts": 39,
+"marks": 354,
+"essays": 4,
+"mcq": 13,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "employer-employee-relations",
+"name": "Employer-employee relations",
+"group": "3.6",
+"strand": "3.6",
+"paper": "3.6",
+"code": "3.6",
+"option": null,
+"statements": [
+"3.6.5"
+],
+"statementText": {
+"3.6.5": "Making human resource decisions: improving employer-employee relations: Influences on the extent and methods of employee involvement in decision making; How to manage and improve employer-employee communications and relations; Value of good employer-employee relations"
+},
+"statementShort": {
+"3.6.5": "Making human resource decisions: improving employer-employee relations"
+},
+"asStatements": [
+"3.6.5"
+],
+"levels": {
+"3.6.5": "AS & A level"
+},
+"parts": 11,
+"marks": 131,
+"essays": 0,
+"mcq": 1,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "mission-objectives-and-strategy",
+"name": "Mission, corporate objectives and strategy",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.1"
+],
+"statementText": {
+"3.7.1": "Mission, corporate objectives, functional objectives and strategy: Influences on the mission of a business; Internal and external influences on corporate objectives and decisions; The links between mission, corporate objectives and strategy; The distinction between strategy and tactics; The impact of strategic decision making on functional decision making; Internal and external influences on functional objectives and decisions; The value of SWOT analysis"
+},
+"statementShort": {
+"3.7.1": "Mission, corporate objectives, functional objectives and strategy"
+},
+"asStatements": [],
+"levels": {
+"3.7.1": "A level only"
+},
+"parts": 14,
+"marks": 149,
+"essays": 1,
+"mcq": 6,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "financial-ratio-analysis",
+"name": "Financial ratio analysis",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.2"
+],
+"statementText": {
+"3.7.2": "Analysing the existing internal position of a business to assess strengths and weaknesses: financial ratio analysis: How to assess the financial performance of a business using balance sheets, income statements and financial ratios; The value of financial ratios when assessing performance"
+},
+"statementShort": {
+"3.7.2": "Analysing the existing internal position of a business to assess strengths and weaknesses: financial ratio analysis"
+},
+"asStatements": [],
+"levels": {
+"3.7.2": "A level only"
+},
+"parts": 32,
+"marks": 254,
+"essays": 2,
+"mcq": 6,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "overall-performance",
+"name": "Overall performance: core competences, balanced scorecard and triple bottom line",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.3"
+],
+"statementText": {
+"3.7.3": "Analysing the existing internal position of a business to assess strengths and weaknesses: overall performance: How to analyse data other than financial statements to assess the strengths and weaknesses of a business; The importance of core competences; Assessing short- and long-term performance; The value of different measures of assessing business performance"
+},
+"statementShort": {
+"3.7.3": "Analysing the existing internal position of a business to assess strengths and weaknesses: overall performance"
+},
+"asStatements": [],
+"levels": {
+"3.7.3": "A level only"
+},
+"parts": 14,
+"marks": 191,
+"essays": 3,
+"mcq": 4,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "political-and-legal-change",
+"name": "Political and legal change",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.4"
+],
+"statementText": {
+"3.7.4": "Analysing the external environment to assess opportunities and threats: political and legal change: The impact of changes in the political and legal environment on strategic and functional decision making"
+},
+"statementShort": {
+"3.7.4": "Analysing the external environment to assess opportunities and threats: political and legal change"
+},
+"asStatements": [],
+"levels": {
+"3.7.4": "A level only"
+},
+"parts": 6,
+"marks": 94,
+"essays": 1,
+"mcq": 1,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "economic-change",
+"name": "Economic change",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.5"
+],
+"statementText": {
+"3.7.5": "Analysing the external environment to assess opportunities and threats: economic change: The impact of changes in the UK and the global economic environment on strategic and functional decision making"
+},
+"statementShort": {
+"3.7.5": "Analysing the external environment to assess opportunities and threats: economic change"
+},
+"asStatements": [],
+"levels": {
+"3.7.5": "A level only"
+},
+"parts": 23,
+"marks": 215,
+"essays": 2,
+"mcq": 7,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "social-and-technological-change",
+"name": "Social and technological change",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.6"
+],
+"statementText": {
+"3.7.6": "Analysing the external environment to assess opportunities and threats: social and technological: The impact of the social and technological environment on strategic and functional decision making; The pressures for socially responsible behaviour"
+},
+"statementShort": {
+"3.7.6": "Analysing the external environment to assess opportunities and threats: social and technological"
+},
+"asStatements": [],
+"levels": {
+"3.7.6": "A level only"
+},
+"parts": 8,
+"marks": 123,
+"essays": 2,
+"mcq": 1,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "competitive-environment",
+"name": "The competitive environment: Porter's five forces",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.7"
+],
+"statementText": {
+"3.7.7": "Analysing the external environment to assess opportunities and threats: the competitive environment: Porter’s five forces, how and why these might change, and the implications of these forces for strategic and functional decision making and profits"
+},
+"statementShort": {
+"3.7.7": "Analysing the external environment to assess opportunities and threats: the competitive environment"
+},
+"asStatements": [],
+"levels": {
+"3.7.7": "A level only"
+},
+"parts": 9,
+"marks": 102,
+"essays": 1,
+"mcq": 3,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "investment-appraisal",
+"name": "Investment appraisal",
+"group": "3.7",
+"strand": "3.7",
+"paper": "3.7",
+"code": "3.7",
+"option": null,
+"statements": [
+"3.7.8"
+],
+"statementText": {
+"3.7.8": "Analysing strategic options: investment appraisal: Financial methods of assessing an investment; Factors influencing investment decisions"
+},
+"statementShort": {
+"3.7.8": "Analysing strategic options: investment appraisal"
+},
+"asStatements": [],
+"levels": {
+"3.7.8": "A level only"
+},
+"parts": 13,
+"marks": 91,
+"essays": 0,
+"mcq": 4,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "strategic-direction",
+"name": "Strategic direction: Ansoff's matrix",
+"group": "3.8",
+"strand": "3.8",
+"paper": "3.8",
+"code": "3.8",
+"option": null,
+"statements": [
+"3.8.1"
+],
+"statementText": {
+"3.8.1": "Strategic direction: choosing which markets to compete in and what products to offer: Factors influencing which markets to compete in and which products to offer; The reasons for choosing and value of different options for strategic direction"
+},
+"statementShort": {
+"3.8.1": "Strategic direction: choosing which markets to compete in and what products to offer"
+},
+"asStatements": [],
+"levels": {
+"3.8.1": "A level only"
+},
+"parts": 9,
+"marks": 61,
+"essays": 2,
+"mcq": 6,
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "strategic-positioning",
+"name": "Strategic positioning: Porter and Bowman",
+"group": "3.8",
+"strand": "3.8",
+"paper": "3.8",
+"code": "3.8",
+"option": null,
+"statements": [
+"3.8.2"
+],
+"statementText": {
+"3.8.2": "Strategic positioning: choosing how to compete: How to compete in terms of benefits and price; Influences on the choice of a positioning strategy; The value of different strategic positioning strategies; The benefits of having a competitive advantage; The difficulties of maintaining a competitive advantage"
+},
+"statementShort": {
+"3.8.2": "Strategic positioning: choosing how to compete"
+},
+"asStatements": [],
+"levels": {
+"3.8.2": "A level only"
+},
+"parts": 15,
+"marks": 187,
+"essays": 4,
+"mcq": 6,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "change-in-scale",
+"name": "Change in scale: growth, mergers and economies of scale",
+"group": "3.9",
+"strand": "3.9",
+"paper": "3.9",
+"code": "3.9",
+"option": null,
+"statements": [
+"3.9.1"
+],
+"statementText": {
+"3.9.1": "Assessing a change in scale: The reasons why businesses grow or retrench; The difference between organic and external growth; How to manage issues caused by growth and retrenchment; The impact of growth or retrenchment on the functional areas of the business; Assessing methods and types of growth"
+},
+"statementShort": {
+"3.9.1": "Assessing a change in scale"
+},
+"asStatements": [],
+"levels": {
+"3.9.1": "A level only"
+},
+"parts": 26,
+"marks": 201,
+"essays": 1,
+"mcq": 16,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "innovation",
+"name": "Innovation",
+"group": "3.9",
+"strand": "3.9",
+"paper": "3.9",
+"code": "3.9",
+"option": null,
+"statements": [
+"3.9.2"
+],
+"statementText": {
+"3.9.2": "Assessing innovation: The pressures for innovation; The value of innovation; The ways of becoming an innovative organisation; How to protect innovation and intellectual property; The impact of an innovation strategy on the functional areas of the business"
+},
+"statementShort": {
+"3.9.2": "Assessing innovation"
+},
+"asStatements": [],
+"levels": {
+"3.9.2": "A level only"
+},
+"parts": 10,
+"marks": 139,
+"essays": 2,
+"mcq": 1,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "internationalisation",
+"name": "Globalisation and internationalisation",
+"group": "3.9",
+"strand": "3.9",
+"paper": "3.9",
+"code": "3.9",
+"option": null,
+"statements": [
+"3.9.3"
+],
+"statementText": {
+"3.9.3": "Assessing globalisation and internationalisation: Reasons for greater globalisation of business; The importance of globalisation for business; The importance of emerging economies for business; Reasons for targeting, operating in and trading with international markets; Factors influencing the attractiveness of international markets; Reasons for producing more and sourcing more resources abroad; Ways of entering international markets and value of different methods; Influences on buying, selling and producing abroad; Managing international business"
+},
+"statementShort": {
+"3.9.3": "Assessing globalisation and internationalisation"
+},
+"asStatements": [],
+"levels": {
+"3.9.3": "A level only"
+},
+"parts": 12,
+"marks": 190,
+"essays": 3,
+"mcq": 3,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "digital-technology",
+"name": "Digital technology",
+"group": "3.9",
+"strand": "3.9",
+"paper": "3.9",
+"code": "3.9",
+"option": null,
+"statements": [
+"3.9.4"
+],
+"statementText": {
+"3.9.4": "Assessing greater use of digital technology: The pressures to adopt digital technology; The value of digital technology"
+},
+"statementShort": {
+"3.9.4": "Assessing greater use of digital technology"
+},
+"asStatements": [],
+"levels": {
+"3.9.4": "A level only"
+},
+"parts": 6,
+"marks": 70,
+"essays": 2,
+"mcq": 2,
+"papers": [
+"Paper 1",
+"Paper 2"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "managing-change",
+"name": "Managing change",
+"group": "3.10",
+"strand": "3.10",
+"paper": "3.10",
+"code": "3.10",
+"option": null,
+"statements": [
+"3.10.1"
+],
+"statementText": {
+"3.10.1": "Managing change: Causes of and pressures for change; The value of change; The value of a flexible organisation; The value of managing information and knowledge; Barriers to change; How to overcome barriers to change"
+},
+"statementShort": {
+"3.10.1": "Managing change"
+},
+"asStatements": [],
+"levels": {
+"3.10.1": "A level only"
+},
+"parts": 18,
+"marks": 181,
+"essays": 2,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "organisational-culture",
+"name": "Organisational culture",
+"group": "3.10",
+"strand": "3.10",
+"paper": "3.10",
+"code": "3.10",
+"option": null,
+"statements": [
+"3.10.2"
+],
+"statementText": {
+"3.10.2": "Managing organisational culture: The importance of organisational culture; The influences on organisational culture; The reasons for and problems of changing organisational culture"
+},
+"statementShort": {
+"3.10.2": "Managing organisational culture"
+},
+"asStatements": [],
+"levels": {
+"3.10.2": "A level only"
+},
+"parts": 13,
+"marks": 128,
+"essays": 3,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "strategic-implementation",
+"name": "Strategic implementation and network analysis",
+"group": "3.10",
+"strand": "3.10",
+"paper": "3.10",
+"code": "3.10",
+"option": null,
+"statements": [
+"3.10.3"
+],
+"statementText": {
+"3.10.3": "Managing strategic implementation: How to implement strategy effectively; The importance of organisational structure in strategic implementation; The value of network analysis in strategic implementation"
+},
+"statementShort": {
+"3.10.3": "Managing strategic implementation"
+},
+"asStatements": [],
+"levels": {
+"3.10.3": "A level only"
+},
+"parts": 16,
+"marks": 84,
+"essays": 0,
+"mcq": 8,
+"papers": [
+"Paper 1",
+"Paper 3"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "why-strategies-fail",
+"name": "Why strategies fail",
+"group": "3.10",
+"strand": "3.10",
+"paper": "3.10",
+"code": "3.10",
+"option": null,
+"statements": [
+"3.10.4"
+],
+"statementText": {
+"3.10.4": "Problems with strategy and why strategies fail: Difficulties of strategic decision making and implementing strategy; Planned v emergent strategy; Reasons for strategic drift; Evaluating strategic performance; The value of strategic planning; The value of contingency planning and crisis management"
+},
+"statementShort": {
+"3.10.4": "Problems with strategy and why strategies fail"
+},
+"asStatements": [],
+"levels": {
+"3.10.4": "A level only"
+},
+"parts": 11,
+"marks": 120,
+"essays": 2,
+"mcq": 5,
+"papers": [
+"Paper 1",
+"Paper 2",
+"Paper 3"
+],
+"asOrA": "A level only"
+}
+]

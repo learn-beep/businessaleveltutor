@@ -1,0 +1,43 @@
+{
+ "topic": "motivation",
+ "name": "Motivation in theory and practice",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Motivation",
+   "definition": "The desire or willingness of employees to work hard and to complete a task well.",
+   "examiner": "Link motivation to an outcome for the business: productivity, quality, labour turnover or absenteeism."
+  },
+  {
+   "term": "Taylor: scientific management",
+   "definition": "The view that workers are motivated mainly by money, so work should be broken into simple tasks, the best method found, and pay linked to output through piece rates.",
+   "examiner": "Fits repetitive, measurable work; less convincing where quality or creativity matters."
+  },
+  {
+   "term": "Mayo: human relations theory",
+   "definition": "The view that workers are motivated by social factors: being part of a team, good communication and managers taking an interest in them.",
+   "examiner": "Associated with team working and consultation rather than pay."
+  },
+  {
+   "term": "Maslow's hierarchy of needs",
+   "definition": "Five levels of need, from physiological and safety through social and esteem to self-actualisation; a need motivates only until it is met, when the next level becomes the motivator.",
+   "examiner": "Match the level to the method: job security meets safety needs, team working meets social needs, recognition meets esteem needs."
+  },
+  {
+   "term": "Herzberg's two-factor theory",
+   "definition": "Hygiene factors (pay, conditions, company policy) prevent dissatisfaction but do not motivate; motivators (achievement, recognition, responsibility, the work itself) create satisfaction.",
+   "examiner": "The key point is that pay is a hygiene factor: raising it removes dissatisfaction rather than motivating."
+  },
+  {
+   "term": "Financial incentives",
+   "definition": "Methods that use money to motivate: piecework, commission, bonuses, profit share and performance-related pay.",
+   "examiner": "Say which one fits the job in the extract and what it might do to quality or teamwork."
+  },
+  {
+   "term": "Non-financial techniques",
+   "definition": "Delegation, consultation, empowerment, team working, flexible working, job enrichment, job rotation and job enlargement.",
+   "examiner": "Job enrichment adds responsibility (vertical); job enlargement adds more tasks at the same level (horizontal). They are often confused."
+  }
+ ]
+}

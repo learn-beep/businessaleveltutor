@@ -1,0 +1,66 @@
+{
+ "source": "Pearson's published overall grade boundaries (June 2026 and June 2025 from Pearson's documents; June 2022 to 2024 from published tables of Pearson's figures). The A-level total is Pearson's weighted 335 (Papers 1 and 2 count 35% each, Paper 3 30%), not the 300 raw marks on the papers; the AS total is 160 (two 80-mark papers).",
+ "alevel": [
+  {
+   "series": "June 2026",
+   "max": 335,
+   "A*": 251,
+   "A": 233,
+   "B": 203,
+   "C": 173,
+   "D": 143,
+   "E": 113
+  },
+  {
+   "series": "June 2025",
+   "max": 335,
+   "A*": 250,
+   "A": 231,
+   "B": 200,
+   "C": 169,
+   "D": 139,
+   "E": 109
+  },
+  {
+   "series": "June 2024",
+   "max": 335,
+   "A*": 237,
+   "A": 216,
+   "B": 186,
+   "C": 156,
+   "D": 126,
+   "E": 97
+  },
+  {
+   "series": "June 2023",
+   "max": 335,
+   "A*": 236,
+   "A": 216,
+   "B": 184,
+   "C": 152,
+   "D": 120,
+   "E": 88
+  },
+  {
+   "series": "June 2022",
+   "max": 335,
+   "A*": 239,
+   "A": 218,
+   "B": 184,
+   "C": 151,
+   "D": 118,
+   "E": 85
+  }
+ ],
+ "as": [
+  {
+   "series": "June 2026",
+   "max": 160,
+   "A": 106,
+   "B": 95,
+   "C": 84,
+   "D": 73,
+   "E": 63
+  }
+ ]
+}

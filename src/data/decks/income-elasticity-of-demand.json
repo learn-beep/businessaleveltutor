@@ -1,0 +1,33 @@
+{
+ "topic": "income-elasticity-of-demand",
+ "name": "Income elasticity of demand",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Income elasticity of demand (YED)",
+   "definition": "A measure of the responsiveness of quantity demanded to a change in income: percentage change in quantity demanded divided by percentage change in income.",
+   "examiner": "Keep the sign: for YED the sign tells you what kind of good it is."
+  },
+  {
+   "term": "Normal good",
+   "definition": "A good with a positive YED: demand rises as incomes rise.",
+   "examiner": "A YED between 0 and +1 is a necessity; above +1 is a luxury."
+  },
+  {
+   "term": "Luxury good",
+   "definition": "A good with a YED greater than +1: demand rises more than proportionately as incomes rise.",
+   "examiner": "Luxuries sell well in a boom and suffer in a recession: link this to the economic conditions in the extract."
+  },
+  {
+   "term": "Inferior good",
+   "definition": "A good with a negative YED: demand falls as incomes rise, as consumers switch to better alternatives.",
+   "examiner": "Inferior does not mean poor quality. Discount retailers can gain when incomes fall."
+  },
+  {
+   "term": "Using YED",
+   "definition": "Businesses use YED for sales forecasting, for planning output and staffing through the economic cycle, and for deciding which products to stock or develop.",
+   "examiner": "Like PED, the figure is an estimate from past data and assumes other things stay the same: a ready evaluation point."
+  }
+ ]
+}

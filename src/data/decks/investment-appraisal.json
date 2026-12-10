@@ -1,0 +1,38 @@
+{
+ "topic": "investment-appraisal",
+ "name": "Investment appraisal",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Investment appraisal",
+   "definition": "The use of quantitative techniques to assess whether an investment is worthwhile, or to choose between investments.",
+   "examiner": "Results inform the decision; they do not make it. Bring in the non-financial factors from the extract."
+  },
+  {
+   "term": "Simple payback",
+   "definition": "The time it takes for the net cash flows from an investment to repay its initial cost.",
+   "examiner": "Give years and months. For the part-year: amount still needed ÷ net cash flow in that year × 12."
+  },
+  {
+   "term": "Average rate of return (ARR)",
+   "definition": "Average annual profit from an investment as a percentage of its initial cost: (total net profit ÷ number of years) ÷ initial cost × 100.",
+   "examiner": "Subtract the initial cost from the total net cash flows first; forgetting to do so is the classic error."
+  },
+  {
+   "term": "Net present value (NPV)",
+   "definition": "The total of an investment's future net cash flows, each discounted to its present value, minus the initial cost.",
+   "examiner": "Multiply each year's net cash flow by the discount factor given, add them up, then subtract the initial cost. A positive NPV is worthwhile at that discount rate."
+  },
+  {
+   "term": "Discounted cash flow",
+   "definition": "A method that reduces future cash flows to their present value, to reflect the time value of money: money received in the future is worth less than the same sum today.",
+   "examiner": "You are given the discount factors; you are not expected to calculate them."
+  },
+  {
+   "term": "Limitations of investment appraisal",
+   "definition": "All three methods rely on forecast cash flows that become less reliable further into the future; payback ignores cash flows after the payback point and ARR ignores their timing.",
+   "examiner": "Tie the limitation to the investment in the extract, for example a new market where forecasts are especially uncertain."
+  }
+ ]
+}

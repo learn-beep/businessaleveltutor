@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "lianne",
+    "name": "Liane",
+    "title": "A-level Business tutor and former Edexcel examiner",
+    "photo": "/tutors/lianne.webp",
+    "bio": [
+      "Liane has taught at A level for over twenty years, in an Ofsted-rated outstanding school, where she was Head of Department, and in an outstanding sixth-form college.",
+      "She has been an examiner for Edexcel A-level Business and A-level Economics, so her lessons are built around what the mark schemes actually reward: using the extract for the application marks, chains of reasoning that take a 12- or 20-mark answer into the top level, a supported judgement at the end, and accurate calculations.",
+      "Each session covers the topic in full, then real past-paper questions which she marks against the levels grids and goes over with you."
+    ],
+    "offers": [
+      "One-to-one online sessions for Year 12 and Year 13, at a regular weekly slot",
+      "Marking of extended answers with examiner-style written feedback",
+      "Mock-paper walk-throughs before the May and June exams"
+    ],
+    "reviews": [
+      {
+        "who": "Julian Kwan",
+        "when": "November 2026",
+        "stars": 5,
+        "text": "I had A level Economics tuition with Liane, she is a superb tutor who helped me get an A*. What made her lessons different from most other tutors is the personalised additional ‘homework’ she would set to complement every lesson; being able to answer a couple essay questions every week and have them marked and then analysed during the next lesson was enormously helpful in building exam technique. This was helpful because for a lot of people, their school subject teachers may not have the time to mark essays you hand in, nor discuss it at the depth that she does. Additionally, Liane knows the exam inside out and is well versed in exam technique."
+      }
+    ],
+    "reviewSource": "Google reviews of A-level Tutors Online",
+    "fee": null
+  }
+]

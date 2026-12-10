@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hint from '../../components/Hint.astro';
+import spec from '../../data/spec.json';
+const sections = spec.filter((s) => s.statements.length);
+const total = sections.reduce((n, s) => n + s.statements.length, 0);
+const papers = [['3.1', 'What is business?'], ['3.2', 'Managers, leadership and decision making'], ['3.3', 'Decision making to improve marketing performance'], ['3.4', 'Decision making to improve operational performance'], ['3.5', 'Decision making to improve financial performance'], ['3.6', 'Decision making to improve human resource performance'], ['3.7', 'Analysing the strategic position of a business (A level only)'], ['3.8', 'Choosing strategic direction (A level only)'], ['3.9', 'Strategic methods: how to pursue strategies (A level only)'], ['3.10', 'Managing strategic change (A level only)']].map(([c, t]) => [c, `${c} ${t}`]);
+---
+<Base title="AQA A-level Business specification checklist (7132): all 42 subsections, tickable" description="All 42 subsections of the AQA A-level Business specification (7132) as a tickable checklist, with the content that was also in the AS (3.1 to 3.6) marked and links to the past-paper questions for each topic." context="specification" leadLine="Big gaps on the checklist? A tutor can plan the order to close them.">
+  <h1>Specification checklist</h1>
+  <p>Every subsection of the AQA Business specification (7132, version 2.0), with the content rows as AQA lists them. Tick what you're confident with; ticks are saved in this browser only. Sections 3.1 to 3.6 were the whole of the AS (7131, last sat June 2025); 3.7 to 3.10 are A level only. All three A-level papers can draw on any section. June 2027 is the last series of this specification.</p>
+  <Hint id="ticks" text="Ticks are saved in this browser only. The revision planner uses them to pick your weak topics." />
+  <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
+  {papers.map(([n, h]) => (
+    <>
+      <h2 class="strand-head">{h}</h2>
+      {sections.filter((s) => s.code === n).map((s) => (
+        <section>
+          <h3 class="small-text"><span class="muted">{s.area}</span> {s.topic && <a class="small-text" href={`/questions/${s.topic}/`}>questions</a>}</h3>
+          <ul class="spec-list">
+            {s.statements.map((st) => (
+              <li><label><input type="checkbox" data-spec={st.id} /><span><strong>{st.id}</strong> {st.short}{st.as && <span class="pill pill-easy" style="margin-left:.4rem">AS</span>}{st.points?.length ? <ul class="muted small-text">{st.points.map((pt) => <li>{pt.k}) {pt.t}</li>)}</ul> : <br />}{!st.points?.length && <span class="muted small-text">{st.text}</span>}</span></label></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  ))}
+  <script>
+    const KEY = 'malt-aqa-spec';
+    const boxes = document.querySelectorAll('input[data-spec]');
+    const done = document.getElementById('done');
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const paint = () => { let n = 0; boxes.forEach((b) => { b.checked = !!state[b.dataset.spec]; if (b.checked) n++; }); done.textContent = String(n); };
+    boxes.forEach((b) => b.addEventListener('change', () => { state[b.dataset.spec] = b.checked; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} paint(); }));
+    document.getElementById('clear').addEventListener('click', () => { state = {}; try { localStorage.removeItem(KEY); } catch {} paint(); });
+    paint();
+  </script>
+</Base>

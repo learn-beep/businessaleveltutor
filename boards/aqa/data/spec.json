@@ -1,0 +1,1826 @@
+[
+{
+"code": "3.1",
+"title": "What is business?",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "nature-and-purpose-of-business",
+"statements": [
+{
+"id": "3.1.1",
+"short": "Understanding the nature and purpose of business",
+"text": "Understanding the nature and purpose of business: Why businesses exist; The relationship between mission and objectives; Why businesses set objectives; The measurement and importance of profit",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Why businesses exist",
+"i": [
+"Business objectives such as profit, growth, survival, cash flow, social and ethical objectives"
+]
+},
+{
+"k": "b",
+"t": "The relationship between mission and objectives",
+"i": []
+},
+{
+"k": "c",
+"t": "Why businesses set objectives",
+"i": []
+},
+{
+"k": "d",
+"t": "The measurement and importance of profit",
+"i": [
+"The measurement of profit should include:",
+"• revenue (also turnover and sales)",
+"• fixed costs",
+"• variable costs",
+"• total costs."
+]
+}
+],
+"page": 11,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"nature-and-purpose-of-business"
+]
+},
+{
+"id": "3.1.2",
+"short": "Understanding different business forms",
+"text": "Understanding different business forms: Reasons for choosing different forms of business and for changing business form; The role of shareholders and why they invest; Influences on share price and the significance of share price changes; The effects of ownership on mission and objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Reasons for choosing different forms of business and for changing business form",
+"i": [
+"Different forms of business include:",
+"• sole traders",
+"• private limited companies and public limited companies",
+"• private sector and public sector organisations",
+"• non-profit organisations",
+"• social enterprises",
+"Issues with different forms of business include:",
+"• unlimited and limited liability",
+"• ordinary share capital",
+"• market capitalisation",
+"• dividends."
+]
+},
+{
+"k": "b",
+"t": "The role of shareholders and why they invest",
+"i": []
+},
+{
+"k": "c",
+"t": "Influences on share price and the significance of share price changes",
+"i": []
+},
+{
+"k": "d",
+"t": "The effects of ownership on mission and objectives",
+"i": []
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"business-forms"
+]
+},
+{
+"id": "3.1.3",
+"short": "Understanding that businesses operate within an external environment",
+"text": "Understanding that businesses operate within an external environment: How the external environment can affect costs and demand",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "How the external environment can affect costs and demand",
+"i": [
+"Factors influencing costs and demand to include the effect of:",
+"• competition",
+"• market conditions",
+"• incomes",
+"• interest rates",
+"• demographic factors",
+"• environmental issues and fair trade."
+]
+}
+],
+"page": 13,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"external-environment"
+]
+}
+]
+},
+{
+"code": "3.2",
+"title": "Managers, leadership and decision making",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "management-and-leadership",
+"statements": [
+{
+"id": "3.2.1",
+"short": "Understanding management, leadership and decision making",
+"text": "Understanding management, leadership and decision making: The distinction between management and leadership; Types of management and leadership styles and influences on these; The effectiveness of different styles of management and leadership",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The distinction between management and leadership",
+"i": []
+},
+{
+"k": "b",
+"t": "Types of management and leadership styles and influences on these",
+"i": [
+"Leadership styles should include:",
+"• autocratic",
+"• paternalistic",
+"• democratic",
+"• laissez-faire",
+"Theories of management and leadership should include the Tannenbaum Schmidt continuum."
+]
+},
+{
+"k": "c",
+"t": "The effectiveness of different styles of management and leadership",
+"i": []
+}
+],
+"page": 13,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"management-and-leadership"
+]
+},
+{
+"id": "3.2.2",
+"short": "Understanding management decision making",
+"text": "Understanding management decision making: The value of decision making based on data (scientific decision making) and on intuition; Influences on decision making",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of decision making based on data (scientific decision making) and on intuition",
+"i": [
+"Scientific decision making should include understanding and interpreting decision trees and calculating expected value and net gains.",
+"Decision making to include an understanding of:",
+"• risks",
+"• rewards",
+"• uncertainty",
+"• opportunity cost",
+"• the use and value of decision trees in decision making."
+]
+},
+{
+"k": "b",
+"t": "Influences on decision making",
+"i": [
+"Influences on decision making to include:",
+"• mission",
+"• objectives",
+"• ethics",
+"• the external environment including competition",
+"• resource constraints."
+]
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"management-decision-making"
+]
+},
+{
+"id": "3.2.3",
+"short": "Understanding the role and importance of stakeholders",
+"text": "Understanding the role and importance of stakeholders: The need to consider stakeholder needs when making decisions; Stakeholder needs and the possible overlap and conflict of these needs; How to manage the relationship with different stakeholders",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The need to consider stakeholder needs when making decisions",
+"i": [
+"Stakeholder mapping: stakeholder power and interest"
+]
+},
+{
+"k": "b",
+"t": "Stakeholder needs and the possible overlap and conflict of these needs",
+"i": []
+},
+{
+"k": "c",
+"t": "How to manage the relationship with different stakeholders",
+"i": [
+"Managing the relationship with different stakeholders includes communication and consultation."
+]
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"stakeholders"
+]
+}
+]
+},
+{
+"code": "3.3",
+"title": "Marketing management",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "marketing-objectives",
+"statements": [
+{
+"id": "3.3.1",
+"short": "Setting marketing objectives",
+"text": "Setting marketing objectives: The value of setting marketing objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of setting marketing objectives",
+"i": [
+"Marketing objectives include:",
+"• sales volume and sales value",
+"• market size",
+"• market and sales growth",
+"• market share",
+"• brand loyalty."
+]
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"marketing-objectives"
+]
+},
+{
+"id": "3.3.2",
+"short": "Understanding markets and customers",
+"text": "Understanding markets and customers: The value of primary and secondary marketing research; The value of sampling; The interpretation of marketing data; The interpretation of price and income elasticity of demand data; The value of the concepts of price and income elasticity of demand to marketing decision makers; The use of data in marketing decision making and planning",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of primary and secondary marketing research",
+"i": [
+"Marketing research should include qualitative and quantitative data.",
+"You should be able to calculate market and sales growth, market share and size."
+]
+},
+{
+"k": "b",
+"t": "The value of sampling",
+"i": [
+"Sampling methods should include:",
+"• random",
+"• stratified",
+"• quota."
+]
+},
+{
+"k": "c",
+"t": "The interpretation of marketing data",
+"i": [
+"Interpretation of marketing data should include:",
+"• positive and negative correlation and an understanding of the strength of the relationship",
+"• understanding the concept of confidence intervals",
+"• understanding extrapolation."
+]
+},
+{
+"k": "d",
+"t": "The interpretation of price and income elasticity of demand data",
+"i": [
+"Students should be able to interpret price and income elasticity of demand data and be able to analyse the impact of changes in price and income on revenue (they do not need to be able to calculate these)."
+]
+},
+{
+"k": "e",
+"t": "The value of the concepts of price and income elasticity of demand to marketing decision makers",
+"i": []
+},
+{
+"k": "f",
+"t": "The use of data in marketing decision making and planning",
+"i": []
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"markets-and-customers"
+]
+},
+{
+"id": "3.3.3",
+"short": "Making marketing decisions: segmentation, targeting, positioning",
+"text": "Making marketing decisions: segmentation, targeting, positioning: The process and value of segmentation, targeting and positioning; Influences on choosing a target market and positioning",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The process and value of segmentation, targeting and positioning",
+"i": [
+"Segmentation methods include:",
+"• demographic",
+"• geographic",
+"• income",
+"• behavioural segmentation."
+]
+},
+{
+"k": "b",
+"t": "Influences on choosing a target market and positioning",
+"i": [
+"Targeting may include niche and mass marketing.",
+"Positioning should include market mapping."
+]
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"segmentation-targeting-positioning"
+]
+},
+{
+"id": "3.3.4",
+"short": "Making marketing decisions: using the marketing mix",
+"text": "Making marketing decisions: using the marketing mix: The elements of the marketing mix (7Ps); The influences on and effects of changes in the elements of the marketing mix; Product decisions; Pricing decisions; Decisions about the promotional mix; Distribution (place) decisions; Decisions relating to other elements of the marketing mix: people, process and physical environment; The importance of and influences on an integrated marketing mix; Understanding the value of digital marketing and e-commerce",
+"guidance": "Understanding the value of digital marketing and e-commerce",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The elements of the marketing mix (7Ps)",
+"i": []
+},
+{
+"k": "b",
+"t": "The influences on and effects of changes in the elements of the marketing mix",
+"i": [
+"The marketing mix should be considered for goods and services, both industrial and consumer."
+]
+},
+{
+"k": "c",
+"t": "Product decisions",
+"i": [
+"Product decisions should include:",
+"• the value of product portfolio analysis and the Boston Matrix",
+"• the value of the product life cycle model including extension strategies",
+"• influences on and the value of new product development."
+]
+},
+{
+"k": "d",
+"t": "Pricing decisions",
+"i": [
+"Pricing decisions should include penetration and price skimming."
+]
+},
+{
+"k": "e",
+"t": "Decisions about the promotional mix",
+"i": [
+"Promotional decisions should include:",
+"• the value of branding",
+"• social media",
+"• viral marketing."
+]
+},
+{
+"k": "f",
+"t": "Distribution (place) decisions",
+"i": [
+"Distribution decisions should include multi-channel distribution."
+]
+},
+{
+"k": "g",
+"t": "Decisions relating to other elements of the marketing mix: people, process and physical environment",
+"i": []
+},
+{
+"k": "h",
+"t": "The importance of and influences on an integrated marketing mix",
+"i": [
+"Influences on an integrated marketing mix include:",
+"• the position in the product life cycle",
+"• the Boston Matrix",
+"• the type of product",
+"• marketing objectives",
+"• the target market",
+"• competition",
+"• positioning."
+]
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"marketing-mix"
+]
+}
+]
+},
+{
+"code": "3.4",
+"title": "Operational management",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "operational-objectives",
+"statements": [
+{
+"id": "3.4.1",
+"short": "Setting operational objectives",
+"text": "Setting operational objectives: The value of setting operational objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of setting operational objectives",
+"i": [
+"Operational objectives include:",
+"• costs",
+"• quality",
+"• speed of response",
+"• flexibility",
+"• environmental objectives",
+"• added value."
+]
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"operational-objectives"
+]
+},
+{
+"id": "3.4.2",
+"short": "Analysing operational performance",
+"text": "Analysing operational performance: The interpretation, calculation and use of operations data in operational decision making and planning",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The interpretation, calculation and use of operations data in operational decision making and planning",
+"i": [
+"Students should be able to calculate:",
+"• labour productivity",
+"• unit costs (average costs)",
+"• capacity",
+"• capacity utilisation."
+]
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"operational-performance"
+]
+},
+{
+"id": "3.4.3",
+"short": "Making operational decisions to improve performance: increasing efficiency and productivity",
+"text": "Making operational decisions to improve performance: increasing efficiency and productivity: The importance of capacity; The importance of efficiency and labour productivity; The benefits and difficulties of lean production; How to choose the optimal mix of resources; How to use technology to improve operational efficiency",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The importance of capacity",
+"i": [
+"The importance of capacity should include how to utilise capacity efficiently."
+]
+},
+{
+"k": "b",
+"t": "The importance of efficiency and labour productivity",
+"i": [
+"The importance of efficiency and labour should include:",
+"• how to increase efficiency and labour productivity",
+"• difficulties increasing efficiency and labour productivity."
+]
+},
+{
+"k": "c",
+"t": "The benefits and difficulties of lean production",
+"i": [
+"Lean production should include 'Just in Time' operations vs 'Just in Case'."
+]
+},
+{
+"k": "d",
+"t": "How to choose the optimal mix of resources",
+"i": [
+"The mix of resources should include an understanding of labour and capital intensive processes."
+]
+},
+{
+"k": "e",
+"t": "How to use technology to improve operational efficiency",
+"i": []
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"efficiency-and-productivity"
+]
+},
+{
+"id": "3.4.4",
+"short": "Making operational decisions to improve performance: improving quality",
+"text": "Making operational decisions to improve performance: improving quality: Methods of improving quality; The benefits and difficulties of improving quality; The consequences of poor quality",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Methods of improving quality",
+"i": [
+"Methods of improving quality should include quality assurance vs quality control."
+]
+},
+{
+"k": "b",
+"t": "The benefits and difficulties of improving quality",
+"i": []
+},
+{
+"k": "c",
+"t": "The consequences of poor quality",
+"i": []
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"quality"
+]
+},
+{
+"id": "3.4.5",
+"short": "Making operational decisions to improve performance: managing inventory and supply chains",
+"text": "Making operational decisions to improve performance: managing inventory and supply chains: How to manage supply to match demand and the value of doing so; Influences on the amount of inventory held; Influences on the choice of suppliers; How to manage the supply chain effectively and efficiently and the value of this; The value of outsourcing",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "How to manage supply to match demand and the value of doing so",
+"i": [
+"Ways of matching supply to demand include:",
+"• outsourcing",
+"• use of temporary and part time employees",
+"• producing to order."
+]
+},
+{
+"k": "b",
+"t": "Influences on the amount of inventory held",
+"i": [
+"Inventory control should include:",
+"• interpreting inventory control charts",
+"• lead time",
+"• re-order levels",
+"• buffer level of inventory",
+"• re-order quantities."
+]
+},
+{
+"k": "c",
+"t": "Influences on the choice of suppliers",
+"i": []
+},
+{
+"k": "d",
+"t": "How to manage the supply chain effectively and efficiently and the value of this",
+"i": []
+},
+{
+"k": "e",
+"t": "The value of outsourcing",
+"i": []
+}
+],
+"page": 19,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"inventory-and-supply-chains"
+]
+}
+]
+},
+{
+"code": "3.5",
+"title": "Financial management",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "financial-objectives",
+"statements": [
+{
+"id": "3.5.1",
+"short": "Setting financial objectives",
+"text": "Setting financial objectives: The value of setting financial objectives; The distinction between cash flow and profit; The distinction between gross profit, operating profit and profit for the year",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of setting financial objectives",
+"i": [
+"Financial objectives to include:",
+"• the concept of a return on investment",
+"• revenue, costs and profit objectives",
+"• cash flow objectives."
+]
+},
+{
+"k": "b",
+"t": "The distinction between cash flow and profit",
+"i": []
+},
+{
+"k": "c",
+"t": "The distinction between gross profit, operating profit and profit for the year",
+"i": []
+}
+],
+"page": 19,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"financial-objectives"
+]
+},
+{
+"id": "3.5.2",
+"short": "Analysing financial performance",
+"text": "Analysing financial performance: How to construct and analyse budgets and cash flow forecasts; The value of budgeting; How to construct and interpret break-even charts; How to calculate and illustrate on a break-even chart the effects of changes in price, output and cost; The value of break-even analysis; How to analyse profitability; How to analyse timings of cash inflows and outflows; The use of data for financial decision making and planning",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "How to construct and analyse budgets and cash flow forecasts",
+"i": [
+"Analysing budgets should include variance analysis and adverse and favourable variances."
+]
+},
+{
+"k": "b",
+"t": "The value of budgeting",
+"i": []
+},
+{
+"k": "c",
+"t": "How to construct and interpret break-even charts",
+"i": [
+"Break-even analysis should include:",
+"• break-even output",
+"• margin of safety",
+"• contribution per unit",
+"• total contribution."
+]
+},
+{
+"k": "d",
+"t": "How to calculate and illustrate on a break-even chart the effects of changes in price, output and cost",
+"i": []
+},
+{
+"k": "e",
+"t": "The value of break-even analysis",
+"i": []
+},
+{
+"k": "f",
+"t": "How to analyse profitability",
+"i": [
+"Analysing profitability margins should include the following ratio analysis:",
+"• gross profit",
+"• profit from operations",
+"• profit for the year."
+]
+},
+{
+"k": "g",
+"t": "How to analyse timings of cash inflows and outflows",
+"i": [
+"Analysing timings of cash flow should include an understanding of payables and receivables."
+]
+},
+{
+"k": "h",
+"t": "The use of data for financial decision making and planning",
+"i": []
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"financial-performance"
+]
+},
+{
+"id": "3.5.3",
+"short": "Making financial decisions: sources of finance",
+"text": "Making financial decisions: sources of finance: Internal and external sources of finance; Advantages and disadvantages of different sources of finance for short- and long-term uses",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Internal and external sources of finance",
+"i": [
+"Sources of finance should include:",
+"• debt factoring",
+"• overdrafts",
+"• retained profits",
+"• share capital",
+"• loans",
+"• venture capital",
+"• crowd funding."
+]
+},
+{
+"k": "b",
+"t": "Advantages and disadvantages of different sources of finance for short- and long-term uses",
+"i": []
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"sources-of-finance"
+]
+},
+{
+"id": "3.5.4",
+"short": "Making financial decisions: improving cash flow and profits",
+"text": "Making financial decisions: improving cash flow and profits: Methods of improving cash flow; Methods of improving profits and profitability; Difficulties improving cash flow and profit",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Methods of improving cash flow",
+"i": [
+"Students should be able to assess ways of improving cash flow."
+]
+},
+{
+"k": "b",
+"t": "Methods of improving profits and profitability",
+"i": [
+"Students should be able to assess ways of improving profits and profitability."
+]
+},
+{
+"k": "c",
+"t": "Difficulties improving cash flow and profit",
+"i": []
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"cash-flow-and-profit"
+]
+}
+]
+},
+{
+"code": "3.6",
+"title": "Human resource management",
+"paper": null,
+"option": null,
+"area": "AS and A level",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "human-resource-objectives",
+"statements": [
+{
+"id": "3.6.1",
+"short": "Setting human resource objectives",
+"text": "Setting human resource objectives: The value of setting human resource objectives; Methods of achieving human resource objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The value of setting human resource objectives",
+"i": [
+"Human resource objectives include:",
+"• employee engagement",
+"• talent development",
+"• training",
+"• diversity",
+"• alignment of employee and employer values",
+"• number, skills and location of employees."
+]
+},
+{
+"k": "b",
+"t": "Methods of achieving human resource objectives",
+"i": [
+"Methods should include soft and hard human resource management (HRM) approaches."
+]
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"human-resource-objectives"
+]
+},
+{
+"id": "3.6.2",
+"short": "Analysing human resource performance",
+"text": "Analysing human resource performance: Calculating and interpreting human resource data; The use of data for human resource decision making and planning",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Calculating and interpreting human resource data",
+"i": [
+"Students should be able to calculate and interpret:",
+"• labour turnover",
+"• labour productivity",
+"• employee costs as percentage of turnover",
+"• labour cost per unit."
+]
+},
+{
+"k": "b",
+"t": "The use of data for human resource decision making and planning",
+"i": []
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"human-resource-performance"
+]
+},
+{
+"id": "3.6.3",
+"short": "Making human resource decisions: improving organisational design and managing the human resource flow",
+"text": "Making human resource decisions: improving organisational design and managing the human resource flow: Models of organisational structure; Influences on organisational design; The value of changing organisational design; How managing the human resource flow helps meet human resource objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Models of organisational structure",
+"i": [
+"Organisational structures to include:",
+"• functional",
+"• product-based",
+"• regional",
+"• matrix structure."
+]
+},
+{
+"k": "b",
+"t": "Influences on organisational design",
+"i": [
+"Decisions relating to organisational design include:",
+"• authority",
+"• span",
+"• hierarchy",
+"• delegation",
+"• centralisation and decentralisation."
+]
+},
+{
+"k": "c",
+"t": "The value of changing organisational design",
+"i": []
+},
+{
+"k": "d",
+"t": "How managing the human resource flow helps meet human resource objectives",
+"i": [
+"Human resource flow to include:",
+"• human resource plan",
+"• recruitment",
+"• training",
+"• redeployment",
+"• redundancy."
+]
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"organisational-design"
+]
+},
+{
+"id": "3.6.4",
+"short": "Making human resource decisions: improving motivation and engagement",
+"text": "Making human resource decisions: improving motivation and engagement: The benefits of motivated and engaged employees; How to improve employee engagement and motivation; Influences on the choice and assessment of the effectiveness of financial and non-financial methods of motivating employees",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The benefits of motivated and engaged employees",
+"i": [
+"Theories of motivation should include Taylor, Maslow and Herzberg."
+]
+},
+{
+"k": "b",
+"t": "How to improve employee engagement and motivation",
+"i": [
+"Financial methods of motivation should include:",
+"• piece rate",
+"• commission",
+"• salary schemes",
+"• performance-related pay.",
+"Non-financial methods of motivation should include:",
+"• empowerment",
+"• team working",
+"• flexible working",
+"• job enrichment",
+"• job rotation."
+]
+},
+{
+"k": "c",
+"t": "Influences on the choice and assessment of the effectiveness of financial and non-financial methods of motivating employees",
+"i": []
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"motivation"
+]
+},
+{
+"id": "3.6.5",
+"short": "Making human resource decisions: improving employer-employee relations",
+"text": "Making human resource decisions: improving employer-employee relations: Influences on the extent and methods of employee involvement in decision making; How to manage and improve employer-employee communications and relations; Value of good employer-employee relations",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Influences on the extent and methods of employee involvement in decision making",
+"i": [
+"Employee representation methods to include trade unions and works councils."
+]
+},
+{
+"k": "b",
+"t": "How to manage and improve employer-employee communications and relations",
+"i": []
+},
+{
+"k": "c",
+"t": "Value of good employer-employee relations",
+"i": []
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"employer-employee-relations"
+]
+}
+]
+},
+{
+"code": "3.7",
+"title": "Analysing the strategic position of a business",
+"paper": null,
+"option": null,
+"area": "A level only",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "mission-objectives-and-strategy",
+"statements": [
+{
+"id": "3.7.1",
+"short": "Mission, corporate objectives, functional objectives and strategy",
+"text": "Mission, corporate objectives, functional objectives and strategy: Influences on the mission of a business; Internal and external influences on corporate objectives and decisions; The links between mission, corporate objectives and strategy; The distinction between strategy and tactics; The impact of strategic decision making on functional decision making; Internal and external influences on functional objectives and decisions; The value of SWOT analysis",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Influences on the mission of a business",
+"i": []
+},
+{
+"k": "b",
+"t": "Internal and external influences on corporate objectives and decisions",
+"i": [
+"Influences on corporate objectives should include the pressures for short termism, business ownership, the external and internal environment."
+]
+},
+{
+"k": "c",
+"t": "The links between mission, corporate objectives and strategy",
+"i": []
+},
+{
+"k": "d",
+"t": "The distinction between strategy and tactics",
+"i": []
+},
+{
+"k": "e",
+"t": "The impact of strategic decision making on functional decision making",
+"i": []
+},
+{
+"k": "f",
+"t": "Internal and external influences on functional objectives and decisions",
+"i": []
+},
+{
+"k": "g",
+"t": "The value of SWOT analysis",
+"i": []
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"mission-objectives-and-strategy"
+]
+},
+{
+"id": "3.7.2",
+"short": "Analysing the existing internal position of a business to assess strengths and weaknesses: financial ratio analysis",
+"text": "Analysing the existing internal position of a business to assess strengths and weaknesses: financial ratio analysis: How to assess the financial performance of a business using balance sheets, income statements and financial ratios; The value of financial ratios when assessing performance",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "How to assess the financial performance of a business using balance sheets, income statements and financial ratios",
+"i": [
+"Financial ratio analysis to include:",
+"• profitability (return on capital employed)",
+"• liquidity (current ratio)",
+"• gearing",
+"• efficiency ratios: payables days, receivables days, inventory turnover."
+]
+},
+{
+"k": "b",
+"t": "The value of financial ratios when assessing performance",
+"i": [
+"Data may be analysed over time or in comparison with other businesses."
+]
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"financial-ratio-analysis"
+]
+},
+{
+"id": "3.7.3",
+"short": "Analysing the existing internal position of a business to assess strengths and weaknesses: overall performance",
+"text": "Analysing the existing internal position of a business to assess strengths and weaknesses: overall performance: How to analyse data other than financial statements to assess the strengths and weaknesses of a business; The importance of core competences; Assessing short- and long-term performance; The value of different measures of assessing business performance",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "How to analyse data other than financial statements to assess the strengths and weaknesses of a business",
+"i": [
+"Data other than financial statements should include operations, human resource and marketing data.",
+"Data may be analysed over time or in comparison with other businesses."
+]
+},
+{
+"k": "b",
+"t": "The importance of core competences",
+"i": []
+},
+{
+"k": "c",
+"t": "Assessing short- and long-term performance",
+"i": []
+},
+{
+"k": "d",
+"t": "The value of different measures of assessing business performance",
+"i": [
+"Methods of assessing overall business performance to include Elkington’s Triple Bottom Line (Profit, People, Planet)."
+]
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"overall-performance"
+]
+},
+{
+"id": "3.7.4",
+"short": "Analysing the external environment to assess opportunities and threats: political and legal change",
+"text": "Analysing the external environment to assess opportunities and threats: political and legal change: The impact of changes in the political and legal environment on strategic and functional decision making",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The impact of changes in the political and legal environment on strategic and functional decision making",
+"i": [
+"The political and legal environment should include a broad understanding of the scope and effects of laws related to competition, the labour market and environmental legislation.",
+"The impact of government policy related to enterprise, the role of regulators, infrastructure, the environment and international trade."
+]
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"political-and-legal-change"
+]
+},
+{
+"id": "3.7.5",
+"short": "Analysing the external environment to assess opportunities and threats: economic change",
+"text": "Analysing the external environment to assess opportunities and threats: economic change: The impact of changes in the UK and the global economic environment on strategic and functional decision making",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The impact of changes in the UK and the global economic environment on strategic and functional decision making",
+"i": [
+"Economic factors to include:",
+"• GDP",
+"• taxation",
+"• exchange rates",
+"• inflation",
+"• fiscal and monetary policy",
+"• more open trade v protectionism.",
+"Students should be able to understand economic data, interpret changes in economic data for the UK and globally, and consider the implications of such changes for business."
+]
+}
+],
+"page": 26,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"economic-change"
+]
+},
+{
+"id": "3.7.6",
+"short": "Analysing the external environment to assess opportunities and threats: social and technological",
+"text": "Analysing the external environment to assess opportunities and threats: social and technological: The impact of the social and technological environment on strategic and functional decision making; The pressures for socially responsible behaviour",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The impact of the social and technological environment on strategic and functional decision making",
+"i": [
+"Social changes to include demographic changes and population movements such as:",
+"• migration",
+"• changes in consumer lifestyle and buying behaviour",
+"• the growth of online businesses.",
+"The social environment to include Corporate Social Responsibility (CSR) and:",
+"• the reasons for and against (CSR)",
+"• the difference between the stakeholder v shareholder concept",
+"• Carroll’s Corporate Social Responsibility pyramid.",
+"Technological change should include the impact of technological change on functional areas and strategy."
+]
+},
+{
+"k": "b",
+"t": "The pressures for socially responsible behaviour",
+"i": []
+}
+],
+"page": 26,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"social-and-technological-change"
+]
+},
+{
+"id": "3.7.7",
+"short": "Analysing the external environment to assess opportunities and threats: the competitive environment",
+"text": "Analysing the external environment to assess opportunities and threats: the competitive environment: Porter’s five forces, how and why these might change, and the implications of these forces for strategic and functional decision making and profits",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Porter’s five forces, how and why these might change, and the implications of these forces for strategic and functional decision making and profits",
+"i": [
+"An understanding of the five forces to include:",
+"• entry threat (barriers to entry)",
+"• buyer power",
+"• supplier power",
+"• rivalry",
+"• substitute threat.",
+"Students should consider how the five forces shape competitive strategy."
+]
+}
+],
+"page": 27,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"competitive-environment"
+]
+},
+{
+"id": "3.7.8",
+"short": "Analysing strategic options: investment appraisal",
+"text": "Analysing strategic options: investment appraisal: Financial methods of assessing an investment; Factors influencing investment decisions",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Financial methods of assessing an investment",
+"i": [
+"Investment appraisal should include the calculation and interpretation of payback, average rate of return and net present value."
+]
+},
+{
+"k": "b",
+"t": "Factors influencing investment decisions",
+"i": [
+"Factors to include investment criteria, non-financial factors, risk and uncertainty."
+]
+}
+],
+"page": 27,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"investment-appraisal"
+]
+}
+]
+},
+{
+"code": "3.8",
+"title": "Choosing strategic direction",
+"paper": null,
+"option": null,
+"area": "A level only",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "strategic-direction",
+"statements": [
+{
+"id": "3.8.1",
+"short": "Strategic direction: choosing which markets to compete in and what products to offer",
+"text": "Strategic direction: choosing which markets to compete in and what products to offer: Factors influencing which markets to compete in and which products to offer; The reasons for choosing and value of different options for strategic direction",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Factors influencing which markets to compete in and which products to offer",
+"i": [
+"Strategic direction to include the Ansoff matrix and value of:",
+"• market penetration",
+"• market development",
+"• new product development",
+"• diversification."
+]
+},
+{
+"k": "b",
+"t": "The reasons for choosing and value of different options for strategic direction",
+"i": []
+}
+],
+"page": 27,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"strategic-direction"
+]
+},
+{
+"id": "3.8.2",
+"short": "Strategic positioning: choosing how to compete",
+"text": "Strategic positioning: choosing how to compete: How to compete in terms of benefits and price; Influences on the choice of a positioning strategy; The value of different strategic positioning strategies; The benefits of having a competitive advantage; The difficulties of maintaining a competitive advantage",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "How to compete in terms of benefits and price",
+"i": [
+"Strategic positioning to include Porter’s low cost, differentiation and focus strategies."
+]
+},
+{
+"k": "b",
+"t": "Influences on the choice of a positioning strategy",
+"i": []
+},
+{
+"k": "c",
+"t": "The value of different strategic positioning strategies",
+"i": []
+},
+{
+"k": "d",
+"t": "The benefits of having a competitive advantage",
+"i": []
+},
+{
+"k": "e",
+"t": "The difficulties of maintaining a competitive advantage",
+"i": []
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"strategic-positioning"
+]
+}
+]
+},
+{
+"code": "3.9",
+"title": "Strategic methods: how to pursue strategies",
+"paper": null,
+"option": null,
+"area": "A level only",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "change-in-scale",
+"statements": [
+{
+"id": "3.9.1",
+"short": "Assessing a change in scale",
+"text": "Assessing a change in scale: The reasons why businesses grow or retrench; The difference between organic and external growth; How to manage issues caused by growth and retrenchment; The impact of growth or retrenchment on the functional areas of the business; Assessing methods and types of growth",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The reasons why businesses grow or retrench",
+"i": [
+"Types of growth to include organic and external"
+]
+},
+{
+"k": "b",
+"t": "The difference between organic and external growth",
+"i": []
+},
+{
+"k": "c",
+"t": "How to manage issues caused by growth and retrenchment",
+"i": [
+"Issues with growth should include:",
+"• economies of scale (including technical, purchasing and managerial)",
+"• economies of scope",
+"• diseconomies of scale",
+"• synergy",
+"• overtrading."
+]
+},
+{
+"k": "d",
+"t": "The impact of growth or retrenchment on the functional areas of the business",
+"i": []
+},
+{
+"k": "e",
+"t": "Assessing methods and types of growth",
+"i": [
+"Methods of growth to include mergers, takeovers, ventures, franchising",
+"Types of growth to include vertical (backward and forward), horizontal and conglomerate integration"
+]
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"change-in-scale"
+]
+},
+{
+"id": "3.9.2",
+"short": "Assessing innovation",
+"text": "Assessing innovation: The pressures for innovation; The value of innovation; The ways of becoming an innovative organisation; How to protect innovation and intellectual property; The impact of an innovation strategy on the functional areas of the business",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The pressures for innovation",
+"i": [
+"Types of innovation should include product and process innovation."
+]
+},
+{
+"k": "b",
+"t": "The value of innovation",
+"i": []
+},
+{
+"k": "c",
+"t": "The ways of becoming an innovative organisation",
+"i": [
+"Ways of becoming innovative include:",
+"• Kaizen",
+"• research and development",
+"• intrapreneurship",
+"• benchmarking."
+]
+},
+{
+"k": "d",
+"t": "How to protect innovation and intellectual property",
+"i": [
+"Ways of protecting intellectual property include patents and copyrights."
+]
+},
+{
+"k": "e",
+"t": "The impact of an innovation strategy on the functional areas of the business",
+"i": []
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"innovation"
+]
+},
+{
+"id": "3.9.3",
+"short": "Assessing globalisation and internationalisation",
+"text": "Assessing globalisation and internationalisation: Reasons for greater globalisation of business; The importance of globalisation for business; The importance of emerging economies for business; Reasons for targeting, operating in and trading with international markets; Factors influencing the attractiveness of international markets; Reasons for producing more and sourcing more resources abroad; Ways of entering international markets and value of different methods; Influences on buying, selling and producing abroad; Managing international business",
+"guidance": "Managing international business",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Reasons for greater globalisation of business",
+"i": []
+},
+{
+"k": "b",
+"t": "The importance of globalisation for business",
+"i": []
+},
+{
+"k": "c",
+"t": "The importance of emerging economies for business",
+"i": []
+},
+{
+"k": "d",
+"t": "Reasons for targeting, operating in and trading with international markets",
+"i": [
+"Methods of entering international markets include:",
+"• export",
+"• licensing",
+"• alliances",
+"• direct investment."
+]
+},
+{
+"k": "e",
+"t": "Factors influencing the attractiveness of international markets",
+"i": []
+},
+{
+"k": "f",
+"t": "Reasons for producing more and sourcing more resources abroad",
+"i": [
+"Decisions regarding producing overseas include off-shoring and re-shoring."
+]
+},
+{
+"k": "g",
+"t": "Ways of entering international markets and value of different methods",
+"i": [
+"Targeting overseas markets may include being a multinational."
+]
+},
+{
+"k": "h",
+"t": "Influences on buying, selling and producing abroad",
+"i": []
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"internationalisation"
+]
+},
+{
+"id": "3.9.4",
+"short": "Assessing greater use of digital technology",
+"text": "Assessing greater use of digital technology: The pressures to adopt digital technology; The value of digital technology",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The pressures to adopt digital technology",
+"i": [
+"Digital technology should include automation, e-commerce, big data and data mining."
+]
+},
+{
+"k": "b",
+"t": "The value of digital technology",
+"i": []
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"digital-technology"
+]
+}
+]
+},
+{
+"code": "3.10",
+"title": "Managing strategic change",
+"paper": null,
+"option": null,
+"area": "A level only",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "managing-change",
+"statements": [
+{
+"id": "3.10.1",
+"short": "Managing change",
+"text": "Managing change: Causes of and pressures for change; The value of change; The value of a flexible organisation; The value of managing information and knowledge; Barriers to change; How to overcome barriers to change",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Causes of and pressures for change",
+"i": [
+"Types of change include:",
+"• internal change",
+"• external change",
+"• incremental change",
+"• disruptive change.",
+"Managing change should include:",
+"• Lewin’s force field analysis."
+]
+},
+{
+"k": "b",
+"t": "The value of change",
+"i": []
+},
+{
+"k": "c",
+"t": "The value of a flexible organisation",
+"i": [
+"Flexible organisations include:",
+"• restructuring",
+"• delayering",
+"• flexible employment contracts",
+"• organic structures v mechanistic",
+"• knowledge and information management."
+]
+},
+{
+"k": "d",
+"t": "The value of managing information and knowledge",
+"i": []
+},
+{
+"k": "e",
+"t": "Barriers to change",
+"i": [
+"Kotter and Schlesinger’s four reasons for resistance to change"
+]
+},
+{
+"k": "f",
+"t": "How to overcome barriers to change",
+"i": [
+"Kotter and Schlesinger's six ways of overcoming resistance to change"
+]
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"managing-change"
+]
+},
+{
+"id": "3.10.2",
+"short": "Managing organisational culture",
+"text": "Managing organisational culture: The importance of organisational culture; The influences on organisational culture; The reasons for and problems of changing organisational culture",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The importance of organisational culture",
+"i": [
+"Cultural models should include Handy’s task culture, role culture, power culture and person culture."
+]
+},
+{
+"k": "b",
+"t": "The influences on organisational culture",
+"i": []
+},
+{
+"k": "c",
+"t": "The reasons for and problems of changing organisational culture",
+"i": []
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"organisational-culture"
+]
+},
+{
+"id": "3.10.3",
+"short": "Managing strategic implementation",
+"text": "Managing strategic implementation: How to implement strategy effectively; The importance of organisational structure in strategic implementation; The value of network analysis in strategic implementation",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "How to implement strategy effectively",
+"i": [
+"Implementing strategy effectively to include:",
+"• the value of leadership in strategic implementation",
+"• the value of communications in strategic implementation."
+]
+},
+{
+"k": "b",
+"t": "The importance of organisational structure in strategic implementation",
+"i": []
+},
+{
+"k": "c",
+"t": "The value of network analysis in strategic implementation",
+"i": [
+"Network analysis to include:",
+"• understanding and interpreting network diagrams",
+"• amendment of network diagrams",
+"• identifying the critical path and total float."
+]
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"strategic-implementation"
+]
+},
+{
+"id": "3.10.4",
+"short": "Problems with strategy and why strategies fail",
+"text": "Problems with strategy and why strategies fail: Difficulties of strategic decision making and implementing strategy; Planned v emergent strategy; Reasons for strategic drift; Evaluating strategic performance; The value of strategic planning; The value of contingency planning and crisis management",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Difficulties of strategic decision making and implementing strategy",
+"i": []
+},
+{
+"k": "b",
+"t": "Planned v emergent strategy",
+"i": []
+},
+{
+"k": "c",
+"t": "Reasons for strategic drift",
+"i": []
+},
+{
+"k": "d",
+"t": "Evaluating strategic performance",
+"i": []
+},
+{
+"k": "e",
+"t": "The value of strategic planning",
+"i": []
+},
+{
+"k": "f",
+"t": "The value of contingency planning and crisis management",
+"i": []
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"why-strategies-fail"
+]
+}
+]
+}
+]

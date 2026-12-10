@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allQuestions, allTopics, topicByslug } from '../../lib/data';
+const qs = allQuestions.filter((q) => (q.features || []).includes('draw') && !q.notCurrentSpec).sort((a, b) => b.year - a.year);
+const byTopic = allTopics.map((t) => [t, qs.filter((q) => q.topics.includes(t.slug))]).filter(([, x]) => x.length).sort((a, b) => b[1].length - a[1].length);
+// The charts and diagrams the specification expects students to construct or read. Written by the site; to be checked by a tutor.
+const families = [
+  ['Break-even chart', 'financial-performance', 'Output on the horizontal axis, costs and revenue on the vertical. Fixed costs are a horizontal line, total costs start at fixed costs, total revenue starts at the origin. Break-even is where total revenue crosses total costs; the margin of safety is the gap between that and actual output. Be ready to show the effect of a change in price, output or cost.'],
+  ['Decision tree', 'management-decision-making', 'A square for each decision, a circle for each chance node, probabilities on the branches (adding to 1 at each node) and pay-offs at the ends. Expected value = the sum of each pay-off × its probability; net gain = expected value − the cost of the option. Show the working at each node.'],
+  ['Network (critical path) analysis', 'strategic-implementation', 'Nodes numbered left to right with the earliest start time (forward pass, take the largest) and latest finish time (backward pass, take the smallest). The critical path is the route where the two are equal; total float = LFT − duration − EST.'],
+  ['Product life cycle and Boston Matrix', 'marketing-mix', 'Sales against time through development, introduction, growth, maturity and decline, with extension strategies; market share against market growth for stars, cash cows, question marks and dogs. Usually used in analysis, not drawn for marks.'],
+  ['Inventory control chart', 'inventory-and-supply-chains', 'Inventory level against time: maximum level, re-order level, lead time, buffer inventory and re-order quantity. Be ready to read each off the chart.'],
+  ['Market mapping', 'segmentation-targeting-positioning', 'Two axes that matter to customers (for example price and quality), with each competitor plotted, to show how a business is positioned or where a gap lies.'],
+  ["Ansoff's matrix and Porter's strategies", 'strategic-direction', 'Existing and new products against existing and new markets (market penetration, product development, market development, diversification), with risk rising as you move away from what the business knows.'],
+];
+---
+<Base title="AQA A-level Business charts and diagrams: break-even, decision trees, network analysis" description="Every AQA Business past-paper question that asks you to construct or draw a chart or diagram, by topic, with the mark scheme's own version behind the button, plus a checklist of the charts the specification expects: break-even, decision trees, network analysis, inventory control charts." context="diagrams" leadLine="Losing marks on a decision tree or a network for one wrong node? That is the quickest thing a tutor fixes.">
+  <h1>Charts and diagrams</h1>
+  <p>AQA rarely asks you to draw: only {qs.length} past-paper questions have asked for a chart to be drawn or completed. But the papers constantly give you a break-even chart, a decision tree or a network to read, complete or calculate from, so you need to know how each is built.</p>
+  <h2>The charts you must be able to construct or read</h2>
+  <p class="muted">A checklist of the charts and diagrams on the specification, each linked to its topic's questions. Written by the site from the specification and mark schemes; to be checked by a tutor.</p>
+  <div class="table-wrap"><table><thead><tr><th>Chart or diagram</th><th>What the mark scheme looks for</th><th>Questions</th></tr></thead>
+  <tbody>{families.map(([name, slug, note]) => <tr><td><a href={`/questions/${slug}/`}>{name}</a></td><td>{note}</td><td>{qs.filter((q) => q.topics.includes(slug)).length ? <a href={`#${slug}`}>{qs.filter((q) => q.topics.includes(slug)).length} here</a> : <a href={`/questions/${slug}/`}>topic page</a>}</td></tr>)}</tbody></table></div>
+  <h2>Every chart and diagram question, by topic</h2>
+  {byTopic.map(([t, x]) => <section id={t.slug}><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({x.length})</span></h3>{x.map((q) => <QuestionCard q={q} />)}</section>)}
+</Base>

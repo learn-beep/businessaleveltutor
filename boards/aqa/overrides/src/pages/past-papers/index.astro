@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, PEARSON_MATERIALS } from '../../lib/data';
+const seriesList = [...new Set(allPapers.map((p) => p.series))];
+const cell = (series, spec, n) => allPapers.find((p) => p.series === series && p.spec === spec && p.paperNo === String(n));
+const aSeries = seriesList.filter((s) => [1, 2, 3].some((n) => cell(s, '7132', n)));
+const asSeries = seriesList.filter((s) => [1, 2].some((n) => cell(s, '7131', n)));
+---
+<Base title="AQA A-level Business past papers (7132 and AS 7131) 2017–2025 with question-by-question tables" context="past-papers">
+  <h1>AQA A-level Business past papers</h1>
+  <p>Every 7132 and 7131 series AQA has released since June 2017, and the specimen papers. Each paper page lists every question with its topic, marks and type, and shows the questions with their case material, mark schemes and examiners' comments.</p>
+  <p><a class="btn" href={PEARSON_MATERIALS} rel="noopener">AQA's assessment resources</a></p>
+  <h2>A level (7132)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th><th>Paper 1 (multiple choice, short answers, essays)</th><th>Paper 2 (three data-response questions)</th><th>Paper 3 (one case study)</th></tr></thead>
+    <tbody>{aSeries.map((s) => <tr><td>{s}</td>{[1, 2, 3].map((n) => { const p = cell(s, '7132', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>
+  </table></div>
+  <h2 id="as">AS (7131)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th><th>Paper 1</th><th>Paper 2</th></tr></thead>
+    <tbody>{asSeries.map((s) => <tr><td>{s}</td>{[1, 2].map((n) => { const p = cell(s, '7131', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>
+  </table></div>
+  <p class="muted">The November 2020 and November 2021 papers are the papers printed for the cancelled summer 2020 and 2021 exams (there was no AS series in November 2021). The AS (7131) was last examined in June 2025. June 2027 is the last series of the 7132 A level; the June 2026 papers will be added when AQA releases them, expected in summer 2027.</p>
+</Base>

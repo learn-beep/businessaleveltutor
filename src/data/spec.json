@@ -1,0 +1,2394 @@
+[
+{
+"code": "1.1",
+"title": "Meeting customer needs",
+"paper": null,
+"option": null,
+"area": "Theme 1",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "mass-and-niche-markets",
+"statements": [
+{
+"id": "1.1.1",
+"short": "The market",
+"text": "The market: a) Mass markets and niche markets: • characteristics • market size and market share • brands b) Dynamic markets: • online retailing • how markets change • innovation and market growth • adapting to change c) How competition affects the market d) The difference between risk and uncertainty",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Mass markets and niche markets: • characteristics • market size and market share • brands"
+},
+{
+"k": "b",
+"t": "Dynamic markets: • online retailing • how markets change • innovation and market growth • adapting to change"
+},
+{
+"k": "c",
+"t": "How competition affects the market"
+},
+{
+"k": "d",
+"t": "The difference between risk and uncertainty"
+}
+],
+"page": 6,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"mass-and-niche-markets"
+]
+},
+{
+"id": "1.1.2",
+"short": "Market research",
+"text": "Market research: a) Product and market orientation b) Primary and secondary market research data (quantitative and qualitative) used to: • identify and anticipate customer needs and wants • quantify likely demand • gain insight into consumer behaviour c) Limitations of market research, sample size and bias d) Use of ICT to support market research: • websites • social networking • databases e) Market segmentation",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Product and market orientation"
+},
+{
+"k": "b",
+"t": "Primary and secondary market research data (quantitative and qualitative) used to: • identify and anticipate customer needs and wants • quantify likely demand • gain insight into consumer behaviour"
+},
+{
+"k": "c",
+"t": "Limitations of market research, sample size and bias"
+},
+{
+"k": "d",
+"t": "Use of ICT to support market research: • websites • social networking • databases"
+},
+{
+"k": "e",
+"t": "Market segmentation"
+}
+],
+"page": 6,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"market-research"
+]
+},
+{
+"id": "1.1.3",
+"short": "Market positioning",
+"text": "Market positioning: a) Market mapping b) Competitive advantage of a product or service c) The purpose of product differentiation d) Adding value to products/services",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Market mapping"
+},
+{
+"k": "b",
+"t": "Competitive advantage of a product or service"
+},
+{
+"k": "c",
+"t": "The purpose of product differentiation"
+},
+{
+"k": "d",
+"t": "Adding value to products/services"
+}
+],
+"page": 6,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"market-positioning"
+]
+}
+]
+},
+{
+"code": "1.2",
+"title": "Market",
+"paper": null,
+"option": null,
+"area": "Theme 1",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "demand-and-supply",
+"statements": [
+{
+"id": "1.2.1",
+"short": "Demand",
+"text": "Demand: a) Factors leading to a change in demand: • changes in the prices of substitutes and complementary goods • changes in consumer incomes • fashions, tastes and preferences • advertising and branding • demographics • external shocks • seasonality",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Factors leading to a change in demand: • changes in the prices of substitutes and complementary goods • changes in consumer incomes • fashions, tastes and preferences • advertising and branding • demographics • external shocks • seasonality"
+}
+],
+"page": 7,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"demand-and-supply"
+]
+},
+{
+"id": "1.2.2",
+"short": "Supply",
+"text": "Supply: a) Factors leading to a change in supply: • changes in the costs of production • introduction of new technology • indirect taxes • government subsidies • external shocks",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Factors leading to a change in supply: • changes in the costs of production • introduction of new technology • indirect taxes • government subsidies • external shocks"
+}
+],
+"page": 7,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"demand-and-supply"
+]
+},
+{
+"id": "1.2.3",
+"short": "Markets",
+"text": "Markets: a) The interaction of supply and demand b) The drawing and interpretation of supply and demand diagrams to show the causes and consequences of price changes",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The interaction of supply and demand"
+},
+{
+"k": "b",
+"t": "The drawing and interpretation of supply and demand diagrams to show the causes and consequences of price changes"
+}
+],
+"page": 7,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"demand-and-supply"
+]
+},
+{
+"id": "1.2.4",
+"short": "Price elasticity of demand",
+"text": "Price elasticity of demand: a) Calculation of price elasticity of demand b) Interpretation of numerical values of price elasticity of demand c) The factors influencing price elasticity of demand d) The significance of price elasticity of demand to businesses in terms of implications for pricing e) Calculation and interpretation of the relationship between price elasticity of demand and total revenue",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Calculation of price elasticity of demand"
+},
+{
+"k": "b",
+"t": "Interpretation of numerical values of price elasticity of demand"
+},
+{
+"k": "c",
+"t": "The factors influencing price elasticity of demand"
+},
+{
+"k": "d",
+"t": "The significance of price elasticity of demand to businesses in terms of implications for pricing"
+},
+{
+"k": "e",
+"t": "Calculation and interpretation of the relationship between price elasticity of demand and total revenue"
+}
+],
+"page": 7,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"price-elasticity-of-demand"
+]
+},
+{
+"id": "1.2.5",
+"short": "Income elasticity of demand",
+"text": "Income elasticity of demand: a) Calculation of income elasticity of demand b) Interpretation of numerical values of income elasticity of demand c) The factors influencing income elasticity of demand d) The significance of income elasticity of demand to businesses",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Calculation of income elasticity of demand"
+},
+{
+"k": "b",
+"t": "Interpretation of numerical values of income elasticity of demand"
+},
+{
+"k": "c",
+"t": "The factors influencing income elasticity of demand"
+},
+{
+"k": "d",
+"t": "The significance of income elasticity of demand to businesses"
+}
+],
+"page": 7,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"income-elasticity-of-demand"
+]
+}
+]
+},
+{
+"code": "1.3",
+"title": "Marketing mix and strategy",
+"paper": null,
+"option": null,
+"area": "Theme 1",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "product-and-service-design",
+"statements": [
+{
+"id": "1.3.1",
+"short": "Product/service design",
+"text": "Product/service design: a) Design mix: • function • aesthetics • cost b) Changes in the elements of the design mix to reflect social trends: • concern over resource depletion: designing for waste minimisation, re-use and recycling • ethical sourcing",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Design mix: • function • aesthetics • cost"
+},
+{
+"k": "b",
+"t": "Changes in the elements of the design mix to reflect social trends: • concern over resource depletion: designing for waste minimisation, re-use and recycling • ethical sourcing"
+}
+],
+"page": 8,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"product-and-service-design"
+]
+},
+{
+"id": "1.3.2",
+"short": "Branding and promotion",
+"text": "Branding and promotion: a) Types of promotion b) Types of branding c) The benefits of strong branding: • added value • ability to charge premium prices • reduced price elasticity of demand d) Ways to build a brand • unique selling points (USPs)/differentiation • advertising • sponsorship • the use of social media e) Changes in branding and promotion to reflect social trends: • viral marketing • social media • emotional branding",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Types of promotion"
+},
+{
+"k": "b",
+"t": "Types of branding"
+},
+{
+"k": "c",
+"t": "The benefits of strong branding: • added value • ability to charge premium prices • reduced price elasticity of demand"
+},
+{
+"k": "d",
+"t": "Ways to build a brand • unique selling points (USPs)/differentiation • advertising • sponsorship • the use of social media"
+},
+{
+"k": "e",
+"t": "Changes in branding and promotion to reflect social trends: • viral marketing • social media • emotional branding"
+}
+],
+"page": 8,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"branding-and-promotion"
+]
+},
+{
+"id": "1.3.3",
+"short": "Pricing strategies",
+"text": "Pricing strategies: a) Types of pricing strategy: • cost plus (calculating mark-up on unit cost) • price skimming • penetration • predatory • competitive • psychological b) Factors that determine the most appropriate pricing strategy for a particular situation: • number of USPs/amount of differentiation • price elasticity of demand • level of competition in the business environment • strength of brand • stage in the product life cycle • costs and the need to make a profit c) Changes in pricing to reflect social trends: • online sales • price comparison sites",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Types of pricing strategy: • cost plus (calculating mark-up on unit cost) • price skimming • penetration • predatory • competitive • psychological"
+},
+{
+"k": "b",
+"t": "Factors that determine the most appropriate pricing strategy for a particular situation: • number of USPs/amount of differentiation • price elasticity of demand • level of competition in the business environment • strength of brand • stage in the product life cycle • costs and the need to make a profit"
+},
+{
+"k": "c",
+"t": "Changes in pricing to reflect social trends: • online sales • price comparison sites"
+}
+],
+"page": 9,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"pricing-strategies"
+]
+},
+{
+"id": "1.3.4",
+"short": "Distribution",
+"text": "Distribution: a) Distribution channels b) Changes in distribution to reflect social trends: • online distribution • changing from product to service",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Distribution channels"
+},
+{
+"k": "b",
+"t": "Changes in distribution to reflect social trends: • online distribution • changing from product to service"
+}
+],
+"page": 9,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"distribution"
+]
+},
+{
+"id": "1.3.5",
+"short": "Marketing strategy",
+"text": "Marketing strategy: a) The product life cycle b) Extension strategies: • product • promotion c) Boston Matrix and the product portfolio d) Marketing strategies appropriate for different types of market: • mass markets • niche markets • business to business (B2B) and business to consumer (B2C) marketing e) Consumer behaviour – how businesses develop customer loyalty",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The product life cycle"
+},
+{
+"k": "b",
+"t": "Extension strategies: • product • promotion"
+},
+{
+"k": "c",
+"t": "Boston Matrix and the product portfolio"
+},
+{
+"k": "d",
+"t": "Marketing strategies appropriate for different types of market: • mass markets • niche markets • business to business (B2B) and business to consumer (B2C) marketing"
+},
+{
+"k": "e",
+"t": "Consumer behaviour – how businesses develop customer loyalty"
+}
+],
+"page": 9,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"marketing-strategy"
+]
+}
+]
+},
+{
+"code": "1.4",
+"title": "Managing people",
+"paper": null,
+"option": null,
+"area": "Theme 1",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "approaches-to-staffing",
+"statements": [
+{
+"id": "1.4.1",
+"short": "Approaches to staffing",
+"text": "Approaches to staffing: a) Staff as an asset; staff as a cost b) Flexible workforce: • multi-skilling • part-time and temporary • flexible hours and home working • outsourcing c) Distinction between dismissal and redundancy d) Employer/employee relationships • individual approach • collective bargaining",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Staff as an asset; staff as a cost"
+},
+{
+"k": "b",
+"t": "Flexible workforce: • multi-skilling • part-time and temporary • flexible hours and home working • outsourcing"
+},
+{
+"k": "c",
+"t": "Distinction between dismissal and redundancy"
+},
+{
+"k": "d",
+"t": "Employer/employee relationships • individual approach • collective bargaining"
+}
+],
+"page": 10,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"approaches-to-staffing"
+]
+},
+{
+"id": "1.4.2",
+"short": "Recruitment, selection and training",
+"text": "Recruitment, selection and training: a) Recruitment and selection process: • internal versus external recruitment b) Costs of recruitment, selection and training c) Types of training: • induction • on-the-job • off-the-job",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Recruitment and selection process: • internal versus external recruitment"
+},
+{
+"k": "b",
+"t": "Costs of recruitment, selection and training"
+},
+{
+"k": "c",
+"t": "Types of training: • induction • on-the-job • off-the-job"
+}
+],
+"page": 10,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"recruitment-selection-and-training"
+]
+},
+{
+"id": "1.4.3",
+"short": "Organisational design",
+"text": "Organisational design: a) Structure: • hierarchy • chain of command • span of control • centralised and decentralised b) Types of structure: • tall • flat • matrix c) Impact of different organisational structures on business efficiency and motivation",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Structure: • hierarchy • chain of command • span of control • centralised and decentralised"
+},
+{
+"k": "b",
+"t": "Types of structure: • tall • flat • matrix"
+},
+{
+"k": "c",
+"t": "Impact of different organisational structures on business efficiency and motivation"
+}
+],
+"page": 10,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"organisational-design"
+]
+},
+{
+"id": "1.4.4",
+"short": "Motivation in theory and practice",
+"text": "Motivation in theory and practice: a) The importance of employee motivation to a business b) Motivation theories: • Taylor (scientific management) • Mayo (human relations theory) • Maslow (hierarchy of needs) • Herzberg (two factor theory) c) Financial incentives to improve employee performance: • piecework • commission • bonus • profit share • performance-related pay d) Non-financial techniques to improve employee performance: • delegation • consultation • empowerment • team working • flexible working • job enrichment • job rotation • job enlargement",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The importance of employee motivation to a business"
+},
+{
+"k": "b",
+"t": "Motivation theories: • Taylor (scientific management) • Mayo (human relations theory) • Maslow (hierarchy of needs) • Herzberg (two factor theory)"
+},
+{
+"k": "c",
+"t": "Financial incentives to improve employee performance: • piecework • commission • bonus • profit share • performance-related pay"
+},
+{
+"k": "d",
+"t": "Non-financial techniques to improve employee performance: • delegation • consultation • empowerment • team working • flexible working • job enrichment • job rotation • job enlargement"
+}
+],
+"page": 11,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"motivation"
+]
+},
+{
+"id": "1.4.5",
+"short": "Leadership",
+"text": "Leadership: a) Leadership: • the distinction between management and leadership b) Types of leadership style: • autocratic • paternalistic • democratic • laissez-faire",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Leadership: • the distinction between management and leadership"
+},
+{
+"k": "b",
+"t": "Types of leadership style: • autocratic • paternalistic • democratic • laissez-faire"
+}
+],
+"page": 11,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"leadership"
+]
+}
+]
+},
+{
+"code": "1.5",
+"title": "Entrepreneurs and leaders",
+"paper": null,
+"option": null,
+"area": "Theme 1",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "entrepreneurs",
+"statements": [
+{
+"id": "1.5.1",
+"short": "Role of an entrepreneur",
+"text": "Role of an entrepreneur: a) Creating and setting up a business b) Running and expanding/developing a business c) Innovation within a business (intrapreneurship) d) Barriers to entrepreneurship e) Anticipating risk and uncertainty in the business environment",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Creating and setting up a business"
+},
+{
+"k": "b",
+"t": "Running and expanding/developing a business"
+},
+{
+"k": "c",
+"t": "Innovation within a business (intrapreneurship)"
+},
+{
+"k": "d",
+"t": "Barriers to entrepreneurship"
+},
+{
+"k": "e",
+"t": "Anticipating risk and uncertainty in the business environment"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"entrepreneurs"
+]
+},
+{
+"id": "1.5.2",
+"short": "Entrepreneurial motives and characteristics",
+"text": "Entrepreneurial motives and characteristics: a) Characteristics and skills required b) Reasons why people set up businesses: • financial motives: profit maximisation and profit satisficing • non-financial motives: ethical stance, social entrepreneurship, independence and home working",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Characteristics and skills required"
+},
+{
+"k": "b",
+"t": "Reasons why people set up businesses: • financial motives: profit maximisation and profit satisficing • non-financial motives: ethical stance, social entrepreneurship, independence and home working"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"entrepreneurs"
+]
+},
+{
+"id": "1.5.3",
+"short": "Business objectives",
+"text": "Business objectives: a) Survival b) Profit maximisation c) Other objectives: • sales maximisation • market share • cost efficiency • employee welfare • customer satisfaction • social objectives",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Survival"
+},
+{
+"k": "b",
+"t": "Profit maximisation"
+},
+{
+"k": "c",
+"t": "Other objectives: • sales maximisation • market share • cost efficiency • employee welfare • customer satisfaction • social objectives"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"business-objectives"
+]
+},
+{
+"id": "1.5.4",
+"short": "Forms of business",
+"text": "Forms of business: a) Sole trader, partnership and private limited company b) Franchising, social enterprise, lifestyle businesses, online businesses c) Growth to PLC and stock market flotation",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Sole trader, partnership and private limited company"
+},
+{
+"k": "b",
+"t": "Franchising, social enterprise, lifestyle businesses, online businesses"
+},
+{
+"k": "c",
+"t": "Growth to PLC and stock market flotation"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"forms-of-business"
+]
+},
+{
+"id": "1.5.5",
+"short": "Business choices",
+"text": "Business choices: a) Opportunity cost b) Choices and potential trade-offs",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Opportunity cost"
+},
+{
+"k": "b",
+"t": "Choices and potential trade-offs"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"opportunity-cost-and-trade-offs"
+]
+},
+{
+"id": "1.5.6",
+"short": "Moving from entrepreneur to leader",
+"text": "Moving from entrepreneur to leader: a) The difficulties in developing from an entrepreneur to a leader",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The difficulties in developing from an entrepreneur to a leader"
+}
+],
+"page": 12,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"entrepreneurs"
+]
+}
+]
+},
+{
+"code": "2.1",
+"title": "Raising finance",
+"paper": null,
+"option": null,
+"area": "Theme 2",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "sources-of-finance",
+"statements": [
+{
+"id": "2.1.1",
+"short": "Internal finance",
+"text": "Internal finance: a) Owner’s capital: personal savings b) Retained profit c) Sale of assets",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Owner’s capital: personal savings"
+},
+{
+"k": "b",
+"t": "Retained profit"
+},
+{
+"k": "c",
+"t": "Sale of assets"
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"sources-of-finance"
+]
+},
+{
+"id": "2.1.2",
+"short": "External finance",
+"text": "External finance: a) Sources of finance: • family and friends • banks • peer-to-peer funding • business angels • crowd funding • other businesses b) Methods of finance: • loans • share capital • venture capital • overdrafts • leasing • trade credit • grants",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Sources of finance: • family and friends • banks • peer-to-peer funding • business angels • crowd funding • other businesses"
+},
+{
+"k": "b",
+"t": "Methods of finance: • loans • share capital • venture capital • overdrafts • leasing • trade credit • grants"
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"sources-of-finance"
+]
+},
+{
+"id": "2.1.3",
+"short": "Liability",
+"text": "Liability: a) Implications of limited and unlimited liability b) Finance appropriate for limited and unlimited liability businesses",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Implications of limited and unlimited liability"
+},
+{
+"k": "b",
+"t": "Finance appropriate for limited and unlimited liability businesses"
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"limited-and-unlimited-liability"
+]
+},
+{
+"id": "2.1.4",
+"short": "Planning",
+"text": "Planning: a) Relevance of a business plan in obtaining finance b) Interpretation of a simple cash-flow forecast and calculations based on changes in the cash-flow variables c) Use and limitations of a cash-flow forecast",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Relevance of a business plan in obtaining finance"
+},
+{
+"k": "b",
+"t": "Interpretation of a simple cash-flow forecast and calculations based on changes in the cash-flow variables"
+},
+{
+"k": "c",
+"t": "Use and limitations of a cash-flow forecast"
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"business-plans-and-cash-flow-forecasts"
+]
+}
+]
+},
+{
+"code": "2.2",
+"title": "Financial planning",
+"paper": null,
+"option": null,
+"area": "Theme 2",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "sales-forecasting",
+"statements": [
+{
+"id": "2.2.1",
+"short": "Sales forecasting",
+"text": "Sales forecasting: a) Purpose of sales forecasts b) Factors affecting sales forecasts: • consumer trends • economic variables • actions of competitors c) Difficulties of sales forecasting",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Purpose of sales forecasts"
+},
+{
+"k": "b",
+"t": "Factors affecting sales forecasts: • consumer trends • economic variables • actions of competitors"
+},
+{
+"k": "c",
+"t": "Difficulties of sales forecasting"
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"sales-forecasting"
+]
+},
+{
+"id": "2.2.2",
+"short": "Sales, revenue and costs",
+"text": "Sales, revenue and costs: a) Calculation of sales volume and sales revenue b) Calculation of fixed and variable costs",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Calculation of sales volume and sales revenue"
+},
+{
+"k": "b",
+"t": "Calculation of fixed and variable costs"
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"sales-revenue-and-costs"
+]
+},
+{
+"id": "2.2.3",
+"short": "Break-even",
+"text": "Break-even: a) Contribution: selling price – variable cost per unit b) Break-even point: • total fixed costs + total variable costs = total revenue c) Using contribution to calculate the break-even point d) Margin of safety e) Interpretation of break-even charts f) Limitations of break-even analysis",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Contribution: selling price – variable cost per unit"
+},
+{
+"k": "b",
+"t": "Break-even point: • total fixed costs + total variable costs = total revenue"
+},
+{
+"k": "c",
+"t": "Using contribution to calculate the break-even point"
+},
+{
+"k": "d",
+"t": "Margin of safety"
+},
+{
+"k": "e",
+"t": "Interpretation of break-even charts"
+},
+{
+"k": "f",
+"t": "Limitations of break-even analysis"
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"break-even"
+]
+},
+{
+"id": "2.2.4",
+"short": "Budgets",
+"text": "Budgets: a) Purpose of budgets b) Types of budget: • historical figures • zero based c) Variance analysis d) Difficulties of budgeting",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Purpose of budgets"
+},
+{
+"k": "b",
+"t": "Types of budget: • historical figures • zero based"
+},
+{
+"k": "c",
+"t": "Variance analysis"
+},
+{
+"k": "d",
+"t": "Difficulties of budgeting"
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"budgets"
+]
+}
+]
+},
+{
+"code": "2.3",
+"title": "Managing finance",
+"paper": null,
+"option": null,
+"area": "Theme 2",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "profit",
+"statements": [
+{
+"id": "2.3.1",
+"short": "Profit",
+"text": "Profit: a) Calculation of: • gross profit • operating profit • profit for the year (net profit) b) Statement of comprehensive income (profit and loss account): • measuring profitability: - calculation of gross profit margin, operating profit margin, and profit for the year (net profit) margin • ways to improve profitability c) Distinction between profit and cash",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Calculation of: • gross profit • operating profit • profit for the year (net profit)"
+},
+{
+"k": "b",
+"t": "Statement of comprehensive income (profit and loss account): • measuring profitability: - calculation of gross profit margin, operating profit margin, and profit for the year (net profit) margin • ways to improve profitability"
+},
+{
+"k": "c",
+"t": "Distinction between profit and cash"
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"profit"
+]
+},
+{
+"id": "2.3.2",
+"short": "Liquidity",
+"text": "Liquidity: a) Statement of financial position (balance sheet): • measuring liquidity: - calculating current ratio and acid test ratio • ways to improve liquidity b) Working capital and its management: the importance of cash",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Statement of financial position (balance sheet): • measuring liquidity: - calculating current ratio and acid test ratio • ways to improve liquidity"
+},
+{
+"k": "b",
+"t": "Working capital and its management: the importance of cash"
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"liquidity"
+]
+},
+{
+"id": "2.3.3",
+"short": "Business failure",
+"text": "Business failure: a) Internal and external causes of business failure: • financial factors • non-financial factors",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Internal and external causes of business failure: • financial factors • non-financial factors"
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"business-failure"
+]
+}
+]
+},
+{
+"code": "2.4",
+"title": "Resource management",
+"paper": null,
+"option": null,
+"area": "Theme 2",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "production-productivity-and-efficiency",
+"statements": [
+{
+"id": "2.4.1",
+"short": "Production, productivity and efficiency",
+"text": "Production, productivity and efficiency: a) Methods of production: • job • batch • flow • cell b) Productivity: • output per unit of input per time period: - factors influencing productivity - link between productivity and competitiveness c) Efficiency: • production at minimum average cost: - factors influencing efficiency - distinction between labour and capital intensive production",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Methods of production: • job • batch • flow • cell"
+},
+{
+"k": "b",
+"t": "Productivity: • output per unit of input per time period: - factors influencing productivity - link between productivity and competitiveness"
+},
+{
+"k": "c",
+"t": "Efficiency: • production at minimum average cost: - factors influencing efficiency - distinction between labour and capital intensive production"
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"production-productivity-and-efficiency"
+]
+},
+{
+"id": "2.4.2",
+"short": "Capacity utilisation",
+"text": "Capacity utilisation: a) Capacity utilisation: • current output (divided by) maximum possible output (x 100) b) Implications of under- and over-utilisation of capacity c) Ways of improving capacity utilisation",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Capacity utilisation: • current output (divided by) maximum possible output (x 100)"
+},
+{
+"k": "b",
+"t": "Implications of under- and over-utilisation of capacity"
+},
+{
+"k": "c",
+"t": "Ways of improving capacity utilisation"
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"capacity-utilisation"
+]
+},
+{
+"id": "2.4.3",
+"short": "Stock control",
+"text": "Stock control: a) Interpretation of stock control diagram b) Buffer stocks c) Implications of poor stock control d) Just in time (JIT) management of stock e) Waste minimisation f) Competitive advantage from lean production",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Interpretation of stock control diagram"
+},
+{
+"k": "b",
+"t": "Buffer stocks"
+},
+{
+"k": "c",
+"t": "Implications of poor stock control"
+},
+{
+"k": "d",
+"t": "Just in time (JIT) management of stock"
+},
+{
+"k": "e",
+"t": "Waste minimisation"
+},
+{
+"k": "f",
+"t": "Competitive advantage from lean production"
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"stock-control"
+]
+},
+{
+"id": "2.4.4",
+"short": "Quality management",
+"text": "Quality management: a) Quality: • control • assurance • circles • Total Quality Management (TQM) b) Continuous improvement (Kaizen) c) Competitive advantage from quality management",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Quality: • control • assurance • circles • Total Quality Management (TQM)"
+},
+{
+"k": "b",
+"t": "Continuous improvement (Kaizen)"
+},
+{
+"k": "c",
+"t": "Competitive advantage from quality management"
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"quality-management"
+]
+}
+]
+},
+{
+"code": "2.5",
+"title": "External influences",
+"paper": null,
+"option": null,
+"area": "Theme 2",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "economic-influences",
+"statements": [
+{
+"id": "2.5.1",
+"short": "Economic influences",
+"text": "Economic influences: a) The effect on businesses of changes in: • inflation (the rate of inflation, the Consumer Prices Index) • exchange rates (appreciation, depreciation) • interest rates • taxation and government spending • the business cycle b) The effect of economic uncertainty on the business environment",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The effect on businesses of changes in: • inflation (the rate of inflation, the Consumer Prices Index) • exchange rates (appreciation, depreciation) • interest rates • taxation and government spending • the business cycle"
+},
+{
+"k": "b",
+"t": "The effect of economic uncertainty on the business environment"
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"economic-influences"
+]
+},
+{
+"id": "2.5.2",
+"short": "Legislation",
+"text": "Legislation: a) The effects on businesses of: • consumer protection • employee protection • environmental protection • competition policy • health and safety",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "The effects on businesses of: • consumer protection • employee protection • environmental protection • competition policy • health and safety"
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"legislation"
+]
+},
+{
+"id": "2.5.3",
+"short": "The competitive environment",
+"text": "The competitive environment: a) Competition and market size",
+"guidance": "",
+"level": "AS & A level",
+"points": [
+{
+"k": "a",
+"t": "Competition and market size"
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"competitive-environment"
+]
+}
+]
+},
+{
+"code": "3.1",
+"title": "Business objectives and strategy",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "corporate-objectives",
+"statements": [
+{
+"id": "3.1.1",
+"short": "Corporate objectives",
+"text": "Corporate objectives: a) Development of corporate objectives from mission statement/corporate aims b) Critical appraisal of mission statements/corporate aims",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Development of corporate objectives from mission statement/corporate aims"
+},
+{
+"k": "b",
+"t": "Critical appraisal of mission statements/corporate aims"
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"corporate-objectives"
+]
+},
+{
+"id": "3.1.2",
+"short": "Theories of corporate strategy",
+"text": "Theories of corporate strategy: a) Development of corporate strategy: • Ansoff’s Matrix • Porter’s Strategic Matrix b) Aim of portfolio analysis c) Achieving competitive advantage through distinctive capabilities d) Effect of strategic and tactical decisions on human, physical, and financial resources",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Development of corporate strategy: • Ansoff’s Matrix • Porter’s Strategic Matrix"
+},
+{
+"k": "b",
+"t": "Aim of portfolio analysis"
+},
+{
+"k": "c",
+"t": "Achieving competitive advantage through distinctive capabilities"
+},
+{
+"k": "d",
+"t": "Effect of strategic and tactical decisions on human, physical, and financial resources"
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"corporate-strategy"
+]
+},
+{
+"id": "3.1.3",
+"short": "SWOT analysis",
+"text": "SWOT analysis: a) SWOT analysis • internal considerations: strengths and weaknesses • external considerations: opportunities and threats",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "SWOT analysis • internal considerations: strengths and weaknesses • external considerations: opportunities and threats"
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"swot-and-external-influences"
+]
+},
+{
+"id": "3.1.4",
+"short": "Impact of external influences",
+"text": "Impact of external influences: a) PESTLE (political, economic, social, technological, legal and environmental) b) The changing competitive environment c) Porter’s Five Forces",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "PESTLE (political, economic, social, technological, legal and environmental)"
+},
+{
+"k": "b",
+"t": "The changing competitive environment"
+},
+{
+"k": "c",
+"t": "Porter’s Five Forces"
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"swot-and-external-influences"
+]
+}
+]
+},
+{
+"code": "3.2",
+"title": "Business growth",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "business-growth",
+"statements": [
+{
+"id": "3.2.1",
+"short": "Growth",
+"text": "Growth: a) Objectives of growth: • to achieve economies of scale (internal and external) • increased market power over customers and suppliers • increased market share and brand recognition • increased profitability b) Problems arising from growth: • diseconomies of scale • internal communication • overtrading",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Objectives of growth: • to achieve economies of scale (internal and external) • increased market power over customers and suppliers • increased market share and brand recognition • increased profitability"
+},
+{
+"k": "b",
+"t": "Problems arising from growth: • diseconomies of scale • internal communication • overtrading"
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"business-growth"
+]
+},
+{
+"id": "3.2.2",
+"short": "Mergers and takeovers",
+"text": "Mergers and takeovers: a) Reasons for mergers and takeovers b) Distinction between mergers and takeovers c) Horizontal and vertical integration d) Financial risks and rewards e) Problems of rapid growth",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Reasons for mergers and takeovers"
+},
+{
+"k": "b",
+"t": "Distinction between mergers and takeovers"
+},
+{
+"k": "c",
+"t": "Horizontal and vertical integration"
+},
+{
+"k": "d",
+"t": "Financial risks and rewards"
+},
+{
+"k": "e",
+"t": "Problems of rapid growth"
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"mergers-and-takeovers"
+]
+},
+{
+"id": "3.2.3",
+"short": "Organic growth",
+"text": "Organic growth: a) Distinction between inorganic and organic growth b) Methods of growing organically c) Advantages and disadvantages of organic growth",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Distinction between inorganic and organic growth"
+},
+{
+"k": "b",
+"t": "Methods of growing organically"
+},
+{
+"k": "c",
+"t": "Advantages and disadvantages of organic growth"
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"business-growth"
+]
+},
+{
+"id": "3.2.4",
+"short": "Reasons for staying small",
+"text": "Reasons for staying small: a) Small business survival in competitive markets: • product differentiation and USPs • flexibility in responding to customer needs • customer service • e-commerce",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Small business survival in competitive markets: • product differentiation and USPs • flexibility in responding to customer needs • customer service • e-commerce"
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"business-growth"
+]
+}
+]
+},
+{
+"code": "3.3",
+"title": "Decision-making techniques",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "quantitative-sales-forecasting",
+"statements": [
+{
+"id": "3.3.1",
+"short": "Quantitative sales forecasting",
+"text": "Quantitative sales forecasting: a) Calculation of time-series analysis: • moving averages (three period/four quarter) b) Interpretation of scatter graphs and line of best fit – extrapolation of past data to future c) Limitations of quantitative sales forecasting techniques",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Calculation of time-series analysis: • moving averages (three period/four quarter)"
+},
+{
+"k": "b",
+"t": "Interpretation of scatter graphs and line of best fit – extrapolation of past data to future"
+},
+{
+"k": "c",
+"t": "Limitations of quantitative sales forecasting techniques"
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"quantitative-sales-forecasting"
+]
+},
+{
+"id": "3.3.2",
+"short": "Investment appraisal",
+"text": "Investment appraisal: a) Simple payback b) Average (Accounting) Rate of Return c) Discounted Cash Flow (Net Present Value only) d) Calculations and interpretations of figures generated by these techniques e) Limitations of these techniques",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Simple payback"
+},
+{
+"k": "b",
+"t": "Average (Accounting) Rate of Return"
+},
+{
+"k": "c",
+"t": "Discounted Cash Flow (Net Present Value only)"
+},
+{
+"k": "d",
+"t": "Calculations and interpretations of figures generated by these techniques"
+},
+{
+"k": "e",
+"t": "Limitations of these techniques"
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"investment-appraisal"
+]
+},
+{
+"id": "3.3.3",
+"short": "Decision trees",
+"text": "Decision trees: a) Construct and interpret simple decision tree diagrams b) Calculations and interpretations of figures generated by these techniques c) Limitations of using decision trees",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Construct and interpret simple decision tree diagrams"
+},
+{
+"k": "b",
+"t": "Calculations and interpretations of figures generated by these techniques"
+},
+{
+"k": "c",
+"t": "Limitations of using decision trees"
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"decision-trees"
+]
+},
+{
+"id": "3.3.4",
+"short": "Critical Path Analysis",
+"text": "Critical Path Analysis: a) Nature and purpose of Critical Path Analysis b) Complete and interpret simple networks to identify the critical path c) Calculate: • Earliest Start Time • Latest Finish Time • total float d) Limitations of using Critical Path Analysis",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Nature and purpose of Critical Path Analysis"
+},
+{
+"k": "b",
+"t": "Complete and interpret simple networks to identify the critical path"
+},
+{
+"k": "c",
+"t": "Calculate: • Earliest Start Time • Latest Finish Time • total float"
+},
+{
+"k": "d",
+"t": "Limitations of using Critical Path Analysis"
+}
+],
+"page": 22,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"critical-path-analysis"
+]
+}
+]
+},
+{
+"code": "3.4",
+"title": "Influences on business decisions",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "corporate-influences-and-culture",
+"statements": [
+{
+"id": "3.4.1",
+"short": "Corporate influences",
+"text": "Corporate influences: a) Corporate timescales: short-termism versus long-termism b) Evidence-based versus subjective decision making",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Corporate timescales: short-termism versus long-termism"
+},
+{
+"k": "b",
+"t": "Evidence-based versus subjective decision making"
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"corporate-influences-and-culture"
+]
+},
+{
+"id": "3.4.2",
+"short": "Corporate culture",
+"text": "Corporate culture: a) Strong and weak cultures b) Classification of company cultures: • power • role • task • person c) How corporate culture is formed d) Difficulties in changing an established culture",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Strong and weak cultures"
+},
+{
+"k": "b",
+"t": "Classification of company cultures: • power • role • task • person"
+},
+{
+"k": "c",
+"t": "How corporate culture is formed"
+},
+{
+"k": "d",
+"t": "Difficulties in changing an established culture"
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"corporate-influences-and-culture"
+]
+},
+{
+"id": "3.4.3",
+"short": "Shareholders versus stakeholders",
+"text": "Shareholders versus stakeholders: a) Internal and external stakeholders b) Stakeholder objectives c) Stakeholder and shareholder influences: • stakeholder: that the business considers all of its stakeholders in its business decisions/objectives • shareholder: that the business should focus purely on shareholder returns (increasing share price and dividends) in its business decisions/objectives d) The potential for conflict between profit-based (shareholder) and wider objectives (stakeholder)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Internal and external stakeholders"
+},
+{
+"k": "b",
+"t": "Stakeholder objectives"
+},
+{
+"k": "c",
+"t": "Stakeholder and shareholder influences: • stakeholder: that the business considers all of its stakeholders in its business decisions/objectives • shareholder: that the business should focus purely on shareholder returns (increasing share price and dividends) in its business decisions/objectives"
+},
+{
+"k": "d",
+"t": "The potential for conflict between profit-based (shareholder) and wider objectives (stakeholder)"
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"shareholders-and-stakeholders"
+]
+},
+{
+"id": "3.4.4",
+"short": "Business ethics",
+"text": "Business ethics: a) Ethics of strategic decisions: • trade-offs between profit and ethics b) Pay and rewards c) Corporate Social Responsibility (CSR)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Ethics of strategic decisions: • trade-offs between profit and ethics"
+},
+{
+"k": "b",
+"t": "Pay and rewards"
+},
+{
+"k": "c",
+"t": "Corporate Social Responsibility (CSR)"
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"business-ethics"
+]
+}
+]
+},
+{
+"code": "3.5",
+"title": "Assessing competitiveness",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "financial-statements-and-ratio-analysis",
+"statements": [
+{
+"id": "3.5.1",
+"short": "Interpretation of financial statements",
+"text": "Interpretation of financial statements: a) Statement of comprehensive income (profit and loss account): • key information • stakeholder interest b) Statement of financial position (balance sheet) • key information • stakeholder interest",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Statement of comprehensive income (profit and loss account): • key information • stakeholder interest"
+},
+{
+"k": "b",
+"t": "Statement of financial position (balance sheet) • key information • stakeholder interest"
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"financial-statements-and-ratio-analysis"
+]
+},
+{
+"id": "3.5.2",
+"short": "Ratio analysis",
+"text": "Ratio analysis: a) Calculate: • Gearing ratio • Return on capital employed (ROCE) b) Interpret ratios to make business decisions c) The limitations of ratio analysis",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Calculate: • Gearing ratio • Return on capital employed (ROCE)"
+},
+{
+"k": "b",
+"t": "Interpret ratios to make business decisions"
+},
+{
+"k": "c",
+"t": "The limitations of ratio analysis"
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"financial-statements-and-ratio-analysis"
+]
+},
+{
+"id": "3.5.3",
+"short": "Human resources",
+"text": "Human resources: a) Calculate and interpret the following to help make business decisions: • labour productivity • labour turnover and retention • absenteeism b) Human resource strategies to increase productivity and retention and to reduce turnover and absenteeism: • financial rewards • employee share ownership • consultation strategies • empowerment strategies",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Calculate and interpret the following to help make business decisions: • labour productivity • labour turnover and retention • absenteeism"
+},
+{
+"k": "b",
+"t": "Human resource strategies to increase productivity and retention and to reduce turnover and absenteeism: • financial rewards • employee share ownership • consultation strategies • empowerment strategies"
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"human-resources-data"
+]
+}
+]
+},
+{
+"code": "3.6",
+"title": "Managing change",
+"paper": null,
+"option": null,
+"area": "Theme 3",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "managing-change",
+"statements": [
+{
+"id": "3.6.1",
+"short": "Causes and effects of change",
+"text": "Causes and effects of change: a) Causes of change: • changes in organisational size • poor business performance • new ownership • transformational leadership • the market and other external factors (PESTLE) b) Possible effects on: • competitiveness • productivity • financial performance • stakeholders",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Causes of change: • changes in organisational size • poor business performance • new ownership • transformational leadership • the market and other external factors (PESTLE)"
+},
+{
+"k": "b",
+"t": "Possible effects on: • competitiveness • productivity • financial performance • stakeholders"
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"managing-change"
+]
+},
+{
+"id": "3.6.2",
+"short": "Key factors in change",
+"text": "Key factors in change: a) Organisational culture b) Size of organisation c) Time/speed of change d) Managing resistance to change",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Organisational culture"
+},
+{
+"k": "b",
+"t": "Size of organisation"
+},
+{
+"k": "c",
+"t": "Time/speed of change"
+},
+{
+"k": "d",
+"t": "Managing resistance to change"
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"managing-change"
+]
+},
+{
+"id": "3.6.3",
+"short": "Scenario planning",
+"text": "Scenario planning: a) Identifying key risks through risk assessment • natural disasters • IT systems failure • loss of key staff b) Planning for risk mitigation • business continuity • succession planning",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Identifying key risks through risk assessment • natural disasters • IT systems failure • loss of key staff"
+},
+{
+"k": "b",
+"t": "Planning for risk mitigation • business continuity • succession planning"
+}
+],
+"page": 25,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"managing-change"
+]
+}
+]
+},
+{
+"code": "4.1",
+"title": "Globalisation",
+"paper": null,
+"option": null,
+"area": "Theme 4",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "growing-economies",
+"statements": [
+{
+"id": "4.1.1",
+"short": "Growing economies",
+"text": "Growing economies: a) Growth rate of the UK economy compared to emerging economies b) Growing economic power of countries within Asia, Africa and other parts of the world c) Implications of economic growth for individuals and businesses: • trade opportunities for businesses • employment patterns d) Indicators of growth: • Gross Domestic Product (GDP) per capita • literacy • health • Human Development Index (HDI)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Growth rate of the UK economy compared to emerging economies"
+},
+{
+"k": "b",
+"t": "Growing economic power of countries within Asia, Africa and other parts of the world"
+},
+{
+"k": "c",
+"t": "Implications of economic growth for individuals and businesses: • trade opportunities for businesses • employment patterns"
+},
+{
+"k": "d",
+"t": "Indicators of growth: • Gross Domestic Product (GDP) per capita • literacy • health • Human Development Index (HDI)"
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"growing-economies"
+]
+},
+{
+"id": "4.1.2",
+"short": "International trade and business growth",
+"text": "International trade and business growth: a) Exports and imports b) The link between business specialisation and competitive advantage c) Foreign direct investment (FDI) and link to business growth",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Exports and imports"
+},
+{
+"k": "b",
+"t": "The link between business specialisation and competitive advantage"
+},
+{
+"k": "c",
+"t": "Foreign direct investment (FDI) and link to business growth"
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"international-trade-and-globalisation"
+]
+},
+{
+"id": "4.1.3",
+"short": "Factors contributing to increased globalisation",
+"text": "Factors contributing to increased globalisation: a) Reduction of international trade barriers/trade liberalisation b) Political change c) Reduced cost of transport and communication d) Increased significance of global (transnational) companies e) Increased investment flows (FDI) f) Migration (within and between economies) g) Growth of the global labour force h) Structural change",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Reduction of international trade barriers/trade liberalisation"
+},
+{
+"k": "b",
+"t": "Political change"
+},
+{
+"k": "c",
+"t": "Reduced cost of transport and communication"
+},
+{
+"k": "d",
+"t": "Increased significance of global (transnational) companies"
+},
+{
+"k": "e",
+"t": "Increased investment flows (FDI)"
+},
+{
+"k": "f",
+"t": "Migration (within and between economies)"
+},
+{
+"k": "g",
+"t": "Growth of the global labour force"
+},
+{
+"k": "h",
+"t": "Structural change"
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"international-trade-and-globalisation"
+]
+},
+{
+"id": "4.1.4",
+"short": "Protectionism",
+"text": "Protectionism: a) Tariffs b) Import quotas c) Other trade barriers: • government legislation • domestic subsidies",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Tariffs"
+},
+{
+"k": "b",
+"t": "Import quotas"
+},
+{
+"k": "c",
+"t": "Other trade barriers: • government legislation • domestic subsidies"
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"protectionism-and-trading-blocs"
+]
+},
+{
+"id": "4.1.5",
+"short": "Trading blocs",
+"text": "Trading blocs: a) Expansion of trading blocs: • EU and the single market • ASEAN • NAFTA b) Impact on businesses of trading blocs",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Expansion of trading blocs: • EU and the single market • ASEAN • NAFTA"
+},
+{
+"k": "b",
+"t": "Impact on businesses of trading blocs"
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"protectionism-and-trading-blocs"
+]
+}
+]
+},
+{
+"code": "4.2",
+"title": "Global markets and business expansion",
+"paper": null,
+"option": null,
+"area": "Theme 4",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "global-markets-and-production-locations",
+"statements": [
+{
+"id": "4.2.1",
+"short": "Conditions that prompt trade",
+"text": "Conditions that prompt trade: a) Push factors: • saturated markets • competition b) Pull factors: • economies of scale • risk spreading c) Possibility of off-shoring and outsourcing d) Extending the product life cycle by selling in multiple markets",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Push factors: • saturated markets • competition"
+},
+{
+"k": "b",
+"t": "Pull factors: • economies of scale • risk spreading"
+},
+{
+"k": "c",
+"t": "Possibility of off-shoring and outsourcing"
+},
+{
+"k": "d",
+"t": "Extending the product life cycle by selling in multiple markets"
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-markets-and-production-locations"
+]
+},
+{
+"id": "4.2.2",
+"short": "Assessment of a country as a market",
+"text": "Assessment of a country as a market: a) Factors to consider: • levels and growth of disposable income • ease of doing business • infrastructure • political stability • exchange rate",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Factors to consider: • levels and growth of disposable income • ease of doing business • infrastructure • political stability • exchange rate"
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-markets-and-production-locations"
+]
+},
+{
+"id": "4.2.3",
+"short": "Assessment of a country as a production location",
+"text": "Assessment of a country as a production location: a) Factors to consider: • costs of production • skills and availability of labour force • infrastructure • location in trade bloc • government incentives • ease of doing business • political stability • natural resources • likely return on investment",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Factors to consider: • costs of production • skills and availability of labour force • infrastructure • location in trade bloc • government incentives • ease of doing business • political stability • natural resources • likely return on investment"
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-markets-and-production-locations"
+]
+},
+{
+"id": "4.2.4",
+"short": "Reasons for global mergers or joint ventures",
+"text": "Reasons for global mergers or joint ventures: a) Spreading risk over different countries/regions b) Entering new markets/trade blocs c) Acquiring national/international brand names/patents d) Securing resources/supplies e) Maintaining/increasing global competitiveness",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Spreading risk over different countries/regions"
+},
+{
+"k": "b",
+"t": "Entering new markets/trade blocs"
+},
+{
+"k": "c",
+"t": "Acquiring national/international brand names/patents"
+},
+{
+"k": "d",
+"t": "Securing resources/supplies"
+},
+{
+"k": "e",
+"t": "Maintaining/increasing global competitiveness"
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-mergers-and-joint-ventures"
+]
+},
+{
+"id": "4.2.5",
+"short": "Global competitiveness",
+"text": "Global competitiveness: a) The impact of movements in exchange rates b) Competitive advantage through: • cost competitiveness • differentiation c) Skill shortages and their impact on international competitiveness",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The impact of movements in exchange rates"
+},
+{
+"k": "b",
+"t": "Competitive advantage through: • cost competitiveness • differentiation"
+},
+{
+"k": "c",
+"t": "Skill shortages and their impact on international competitiveness"
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-competitiveness"
+]
+}
+]
+},
+{
+"code": "4.3",
+"title": "Global marketing",
+"paper": null,
+"option": null,
+"area": "Theme 4",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "global-marketing",
+"statements": [
+{
+"id": "4.3.1",
+"short": "Marketing",
+"text": "Marketing: a) Global marketing strategy and global localisation (glocalisation) b) Different marketing approaches: • domestic/ethnocentric • mixed/geocentric • international/polycentric c) Application and adaptation of the marketing mix (4Ps) and Ansoff’s Matrix to global markets",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Global marketing strategy and global localisation (glocalisation)"
+},
+{
+"k": "b",
+"t": "Different marketing approaches: • domestic/ethnocentric • mixed/geocentric • international/polycentric"
+},
+{
+"k": "c",
+"t": "Application and adaptation of the marketing mix (4Ps) and Ansoff’s Matrix to global markets"
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-marketing"
+]
+},
+{
+"id": "4.3.2",
+"short": "Niche markets",
+"text": "Niche markets: a) Cultural diversity: recognition that groups of people across the globe have different interests and values b) Features of global niche markets c) Application and adaptation of the marketing mix (4Ps) to suit global niches",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Cultural diversity: recognition that groups of people across the globe have different interests and values"
+},
+{
+"k": "b",
+"t": "Features of global niche markets"
+},
+{
+"k": "c",
+"t": "Application and adaptation of the marketing mix (4Ps) to suit global niches"
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-marketing"
+]
+},
+{
+"id": "4.3.3",
+"short": "Cultural/social factors",
+"text": "Cultural/social factors: a) Considerations for businesses: • cultural differences • different tastes • language • unintended meanings • inappropriate/inaccurate translations • inappropriate branding and promotion",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Considerations for businesses: • cultural differences • different tastes • language • unintended meanings • inappropriate/inaccurate translations • inappropriate branding and promotion"
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"global-marketing"
+]
+}
+]
+},
+{
+"code": "4.4",
+"title": "Global industries and companies (multinational corporations)",
+"paper": null,
+"option": null,
+"area": "Theme 4",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "multinational-corporations",
+"statements": [
+{
+"id": "4.4.1",
+"short": "The impact of MNCs",
+"text": "The impact of MNCs: a) Impact of MNCs on the local economy: • local labour, wages, working conditions and job creation • local businesses • the local community and environment b) Impact of MNCs on the national economy: • FDI flows • balance of payments • technology and skills transfer • consumers • business culture • tax revenues and transfer pricing",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Impact of MNCs on the local economy: • local labour, wages, working conditions and job creation • local businesses • the local community and environment"
+},
+{
+"k": "b",
+"t": "Impact of MNCs on the national economy: • FDI flows • balance of payments • technology and skills transfer • consumers • business culture • tax revenues and transfer pricing"
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"multinational-corporations"
+]
+},
+{
+"id": "4.4.2",
+"short": "Ethics",
+"text": "Ethics: a) Stakeholder conflicts b) Pay and working conditions c) Environmental considerations: • emissions • waste disposal d) Supply chain considerations: • exploitation of labour • child labour e) Marketing considerations: • misleading product labelling • inappropriate promotional activities",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Stakeholder conflicts"
+},
+{
+"k": "b",
+"t": "Pay and working conditions"
+},
+{
+"k": "c",
+"t": "Environmental considerations: • emissions • waste disposal"
+},
+{
+"k": "d",
+"t": "Supply chain considerations: • exploitation of labour • child labour"
+},
+{
+"k": "e",
+"t": "Marketing considerations: • misleading product labelling • inappropriate promotional activities"
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"multinational-corporations"
+]
+},
+{
+"id": "4.4.3",
+"short": "Controlling MNCs",
+"text": "Controlling MNCs: a) Factors to consider: • political influence • legal control • pressure groups • social media",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Factors to consider: • political influence • legal control • pressure groups • social media"
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"multinational-corporations"
+]
+}
+]
+}
+]

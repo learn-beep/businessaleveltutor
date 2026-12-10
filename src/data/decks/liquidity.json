@@ -1,0 +1,33 @@
+{
+ "topic": "liquidity",
+ "name": "Liquidity and working capital",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Liquidity",
+   "definition": "The ability of a business to meet its short-term debts as they fall due.",
+   "examiner": "A profitable business can still fail through poor liquidity: keep profit and cash apart."
+  },
+  {
+   "term": "Current ratio",
+   "definition": "Current assets ÷ current liabilities.",
+   "examiner": "Express it as a ratio to 1, for example 1.6:1. Around 1.5:1 to 2:1 is the usual guide, but it varies by industry."
+  },
+  {
+   "term": "Acid test ratio",
+   "definition": "(Current assets − inventories) ÷ current liabilities.",
+   "examiner": "Stricter than the current ratio because inventory may be slow to turn into cash. Supermarkets operate safely on low figures."
+  },
+  {
+   "term": "Working capital",
+   "definition": "Current assets minus current liabilities: the finance available for the day-to-day running of the business.",
+   "examiner": "Too little risks not paying suppliers or staff; too much means cash is sitting idle."
+  },
+  {
+   "term": "Ways to improve liquidity",
+   "definition": "Reduce credit given to customers, negotiate longer credit from suppliers, hold less inventory, sell unused assets, or bring in long-term finance.",
+   "examiner": "Each has a drawback (lost customers, strained supplier relations, stock-outs): use it for balance."
+  }
+ ]
+}

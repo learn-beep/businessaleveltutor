@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allQuestions } from '../../lib/data';
+const tagged = allQuestions.filter((q) => (q.skills || []).length && !q.notCurrentSpec);
+const codes = {};
+for (const q of tagged) for (const s of q.skills) { if (!codes[s.code]) codes[s.code] = { text: s.text, qs: [] }; codes[s.code].qs.push(q); }
+const order = Object.keys(codes).sort((a, b) => Number(a.split(' ')[1]) - Number(b.split(' ')[1]));
+const calcs = allQuestions.filter((q) => q.format === 'Calculation' && !q.notCurrentSpec);
+// How each skill is examined, in the site's words. To be checked by a tutor.
+const how = {
+  'QS 1': 'Ratios, averages and fractions: gross, operating and profit for the year margins, the current ratio, gearing, return on capital employed, payables and receivables days, inventory turnover, labour productivity, labour turnover and unit costs. Learn each formula exactly; the mark scheme gives a mark for it even when the arithmetic goes wrong.',
+  'QS 2': 'Percentages and percentage changes: percentage change = (new − old) ÷ old × 100; market share; capacity utilisation; variances as a percentage of budget. Give the answer to two decimal places unless told otherwise and include the % sign.',
+  'QS 3': 'Constructing and reading charts: break-even charts, decision trees, network diagrams, inventory control charts and the graphs in the case material. See the charts and diagrams page for what earns the marks on each.',
+  'QS 4': 'Index numbers: the base period is 100; a move from 100 to 112 is a 12% rise, but from 112 to 120 is 7.1%, not 8%. Used for exchange rates, prices and sales trends in the extracts.',
+  'QS 5': 'Costs, revenue, profit and break-even: contribution per unit = selling price − variable cost per unit; break-even output = fixed costs ÷ contribution per unit; margin of safety = actual output − break-even output; profit = total contribution − fixed costs.',
+  'QS 6': 'Investment appraisal: payback (years and months), average rate of return (average annual return ÷ initial cost × 100) and net present value using the discount factors given. Interpreting the result (and what it leaves out) is where the evaluation marks are.',
+  'QS 7': 'Price and income elasticity of demand: % change in quantity demanded ÷ % change in price (or income). Interpret the sign and size: inelastic (between 0 and −1) means a price rise increases revenue; a negative YED means an inferior good.',
+  'QS 8': 'Using numbers to make a decision: comparing options with expected values, net gains, investment appraisal results or ratios, then weighing them against the non-financial factors in the extract.',
+  'QS 9': 'Using the extracts: the application marks in almost every question. A figure or a quoted phrase from the extract has to appear in the answer and be used, not just copied.',
+};
+---
+<Base title="AQA A-level Business quantitative skills: every calculation question by skill, with mark schemes" description="Every AQA Business past-paper question that uses one of the nine quantitative skills in the specification (ratios, percentage changes, break-even, investment appraisal, elasticities, index numbers), with mark schemes, plus how each skill is examined." context="quantitative-skills" leadLine="Losing the calculation marks, or not sure how to use the figures in the extracts? Message us.">
+  <h1>Quantitative skills</h1>
+  <p>At least 10% of the marks test the nine quantitative skills listed in the specification. Below is how each one is examined, with every past-paper question tagged to it ({tagged.length} questions, {calcs.length} of them pure calculations). Show the working: a correct method with a slip in the arithmetic still earns most of the marks, and a bare wrong number earns none.</p>
+  <h2>The nine skills</h2>
+  <div class="table-wrap"><table><thead><tr><th>Skill</th><th>In the specification</th><th>How it is examined</th><th>Questions</th></tr></thead>
+  <tbody>{order.map((c) => <tr><td><a href={`#${c.replace(' ', '')}`}>{c}</a></td><td>{codes[c].text}</td><td>{how[c] || ''}</td><td>{codes[c].qs.length}</td></tr>)}</tbody></table></div>
+  <p class="muted">Explanations written by the site from the specification's list of quantitative skills and the mark schemes; to be checked by a tutor.</p>
+  {order.filter((c) => c !== 'QS 9' && c !== 'QS 8').map((c) => <section id={c.replace(' ', '')}><h2>{c}: {codes[c].text}</h2><p class="muted">{how[c]}</p>{codes[c].qs.sort((a, b) => b.year - a.year).map((q) => <QuestionCard q={q} showTopics={true} />)}</section>)}
+  <section id="QS8"><h2>QS 8 and QS 9: using the information in the extracts</h2><p class="muted">{how['QS 8']} {how['QS 9']} There are {(codes['QS 8']?.qs.length || 0) + (codes['QS 9']?.qs.length || 0)} of these, mostly the 9- to 24-mark questions on case material; find them on the <a href="/questions/type/extended-response/">levels-marked questions</a> page rather than repeated here.</p></section>
+</Base>

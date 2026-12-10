@@ -1,0 +1,56 @@
+{
+ "source": "AQA's published subject grade boundaries (June 2023, 2024 and 2026 from AQA's documents; June 2022 and June 2025 from published tables of AQA's figures). A level out of 300 (three 100-mark papers), raw marks with no weighting.",
+ "alevel": [
+  {
+   "series": "June 2026",
+   "max": 300,
+   "A*": 212,
+   "A": 192,
+   "B": 165,
+   "C": 138,
+   "D": 111,
+   "E": 85
+  },
+  {
+   "series": "June 2025",
+   "max": 300,
+   "A*": 219,
+   "A": 197,
+   "B": 168,
+   "C": 139,
+   "D": 110,
+   "E": 82
+  },
+  {
+   "series": "June 2024",
+   "max": 300,
+   "A*": 210,
+   "A": 188,
+   "B": 159,
+   "C": 131,
+   "D": 103,
+   "E": 75
+  },
+  {
+   "series": "June 2023",
+   "max": 300,
+   "A*": 217,
+   "A": 193,
+   "B": 163,
+   "C": 133,
+   "D": 103,
+   "E": 73
+  },
+  {
+   "series": "June 2022",
+   "max": 300,
+   "A*": 215,
+   "A": 189,
+   "B": 157,
+   "C": 126,
+   "D": 95,
+   "E": 64
+  }
+ ],
+ "as": []
+}

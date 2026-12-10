@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.businessaleveltutor.com/sitemap-index.xml

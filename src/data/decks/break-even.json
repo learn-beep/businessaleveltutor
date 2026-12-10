@@ -1,0 +1,48 @@
+{
+ "topic": "break-even",
+ "name": "Break-even",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Break-even point",
+   "definition": "The level of output at which total revenue equals total costs, so the business makes neither a profit nor a loss.",
+   "examiner": "State it in units of output, not pounds, unless the question asks for break-even revenue."
+  },
+  {
+   "term": "Contribution per unit",
+   "definition": "Selling price per unit minus variable cost per unit: the amount each sale contributes towards fixed costs and then profit.",
+   "examiner": "Write the formula before the numbers. Contribution is not profit: fixed costs have not yet been covered."
+  },
+  {
+   "term": "Total contribution",
+   "definition": "Contribution per unit multiplied by the number of units sold; equally, total revenue minus total variable costs.",
+   "examiner": "Profit = total contribution − fixed costs is often the quickest route to a profit figure."
+  },
+  {
+   "term": "Break-even output",
+   "definition": "Fixed costs divided by contribution per unit.",
+   "examiner": "Round up to the next whole unit: selling a fraction less than the exact figure leaves a small loss."
+  },
+  {
+   "term": "Margin of safety",
+   "definition": "The difference between the actual (or budgeted) level of output and the break-even level of output.",
+   "examiner": "Give it in units. A bigger margin of safety means sales can fall further before a loss is made: say that when you interpret it."
+  },
+  {
+   "term": "Fixed costs",
+   "definition": "Costs that do not change with the level of output in the short run, such as rent or salaries.",
+   "examiner": "'Do not change with output' is the phrase that scores. Fixed costs can still change over time."
+  },
+  {
+   "term": "Variable costs",
+   "definition": "Costs that change in direct proportion to the level of output, such as raw materials.",
+   "examiner": "Total variable costs rise with output; variable cost per unit is assumed constant in break-even analysis."
+  },
+  {
+   "term": "Limitations of break-even analysis",
+   "definition": "It assumes all output is sold, at one constant price, with constant variable costs per unit, and it is only as reliable as the forecasts behind it.",
+   "examiner": "Use a limitation that fits the business in the extract (seasonal sales, discounts for bulk orders) to reach the evaluation marks."
+  }
+ ]
+}
