@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { allQuestions } from '../../lib/data';
@@ -23,10 +24,10 @@ const how = {
 <Base title="Edexcel A-level Business quantitative skills: every calculation question by skill, with mark schemes" description="Every Pearson Edexcel Business past-paper question that uses one of the nine quantitative skills in the specification (ratios, percentage changes, break-even, investment appraisal, elasticities, index numbers), with mark schemes, plus how each skill is examined." context="quantitative-skills" leadLine="Losing the calculation marks, or not sure how to use the figures in the extracts? Message us.">
   <h1>Quantitative skills</h1>
   <p>At least 10% of the A-level marks test the nine quantitative skills in the specification. Below is how each one is examined, with every past-paper question tagged to it ({tagged.length} questions, {calcs.length} of them pure calculations). Show the working: a correct method with a slip in the arithmetic still earns most of the 4 marks, and a bare wrong number earns none.</p>
-  <h2>The nine skills</h2>
+  <h2 class="h-ico"><Icon name="calculator" />The nine skills</h2>
   <div class="table-wrap"><table><thead><tr><th>Skill</th><th>In the specification</th><th>How it is examined</th><th>Questions</th></tr></thead>
   <tbody>{order.map((c) => <tr><td><a href={`#${c.replace(' ', '')}`}>{c}</a></td><td>{codes[c].text}</td><td>{how[c] || ''}</td><td>{codes[c].qs.length}</td></tr>)}</tbody></table></div>
   <p class="muted">Explanations written by the site from the specification's Appendix 3 and the mark schemes; to be checked by a tutor.</p>
-  {order.filter((c) => c !== 'QS 9' && c !== 'QS 8').map((c) => <section id={c.replace(' ', '')}><h2>{c}: {codes[c].text}</h2><p class="muted">{how[c]}</p>{codes[c].qs.sort((a, b) => b.year - a.year).map((q) => <QuestionCard q={q} showTopics={true} />)}</section>)}
-  <section id="QS8"><h2>QS 8 and QS 9: using the information in the extracts</h2><p class="muted">{how['QS 8']} {how['QS 9']} There are {(codes['QS 8']?.qs.length || 0) + (codes['QS 9']?.qs.length || 0)} of these, mostly the 10-, 12- and 20-mark questions; find them on the <a href="/questions/type/extended-response/">assess questions</a> and <a href="/essays/">20-mark questions</a> pages rather than repeated here.</p></section>
+  {order.filter((c) => c !== 'QS 9' && c !== 'QS 8').map((c) => <section id={c.replace(' ', '')}><h2 class="h-ico"><Icon name="calculator" />{c}: {codes[c].text}</h2><p class="muted">{how[c]}</p>{codes[c].qs.sort((a, b) => b.year - a.year).map((q) => <QuestionCard q={q} showTopics={true} />)}</section>)}
+  <section id="QS8"><h2 class="h-ico"><Icon name="calculator" />QS 8 and QS 9: using the information in the extracts</h2><p class="muted">{how['QS 8']} {how['QS 9']} There are {(codes['QS 8']?.qs.length || 0) + (codes['QS 9']?.qs.length || 0)} of these, mostly the 10-, 12- and 20-mark questions; find them on the <a href="/questions/type/extended-response/">assess questions</a> and <a href="/essays/">20-mark questions</a> pages rather than repeated here.</p></section>
 </Base>

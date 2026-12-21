@@ -65,8 +65,8 @@
    "{essays.length} Paper 1 essays, {extended.length} other levels-marked responses, {topic.mcq} multiple-choice items"
   ],
   [
-   "<h2>Every 20-mark question set on this topic</h2>",
-   "<h2>Every 25-mark essay set on this topic</h2>"
+   "Every 20-mark question set on this topic</h2>",
+   "Every 25-mark essay set on this topic</h2>"
   ],
   [
    "with the extracts, mark schemes, examiner comments and every 20-mark question set.",

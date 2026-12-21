@@ -6,9 +6,9 @@ import Icon from '../../components/Icon.astro';
   <h1>Mini-mock builder</h1>
   <p>Assembles a paper from real AQA questions in the shape of the exam. Paper 1 is fifteen multiple-choice questions (Section A), short-answer questions worth 35 marks (Section B) and two 25-mark essays, one from each of two pairs (Sections C and D). Paper 2 is three data-response questions of about 33 marks each. Paper 3 is one case study with six questions. Data-response questions and case studies are kept whole, so the case material matches the questions. Timed at 1.2 minutes a mark, like the real papers.</p>
   <div class="panel" id="setup">
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="paper"><button class="chip" type="button" data-v="Paper 1" aria-pressed="true">Paper 1 (multiple choice, short answers, essays)</button><button class="chip" type="button" data-v="Paper 2">Paper 2 (data response)</button><button class="chip" type="button" data-v="Paper 3">Paper 3 (case study)</button></div>
-    <h3>Length</h3>
+    <h3 class="h-ico"><Icon name="timer" />Length</h3>
     <div class="chips" data-group="part"><button class="chip" type="button" data-v="short" aria-pressed="true">Short</button><button class="chip" type="button" data-v="mid">Medium</button><button class="chip" type="button" data-v="full">Full paper</button></div>
     <p class="muted" id="shape"></p>
     <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>

@@ -1,4 +1,5 @@
 ---
+import Icon from '../components/Icon.astro';
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
 import { allQuestions, allPapers } from '../lib/data';
@@ -6,7 +7,7 @@ import { allQuestions, allPapers } from '../lib/data';
 <Base title="About this site" context="about" description="Who runs businessaleveltutor.com and where the questions, mark schemes and ratings come from.">
   <h1>About this site</h1>
   <p>businessaleveltutor.com is run by {site.company}, an A-level tutoring business with a small team of specialist tutors. The site exists to give Edexcel and AQA business students the past-paper material they actually use, sorted the way they revise, free and without sign-up; and to introduce students who want more help to a specialist A-level business tutor.</p>
-  <h2>Where the material comes from</h2>
+  <h2 class="h-ico"><Icon name="file" />Where the material comes from</h2>
   <ul>
     <li><strong>Questions, mark schemes and examiner comments</strong> are from Pearson's own published papers for every Business series since June 2016 (8BS0 AS from June 2016, 9BS0 A level from June 2017): {allPapers.length} papers and {allQuestions.length.toLocaleString()} question parts. Each part has been tagged to the specification statement it assesses, its assessment objectives and quantitative skills, and its question type. The extracts for each question are shown with it. Paper 3 is set on a context Pearson releases in advance; the extracts printed in the paper are shown, not the pre-release booklet.</li>
     <li><strong>The AQA section</strong> (<a href={'/a' + 'qa/'}>/aqa/</a>) covers AQA A-level Business 7132 and AS 7131: every paper AQA has released since June 2017, plus the specimen papers, with mark schemes and examiners' comments, sorted by the sections of AQA's specification. June 2027 is the last 7132 series; AQA's new specification (first A-level exams in 2028) is not covered yet.</li>
@@ -14,8 +15,8 @@ import { allQuestions, allPapers } from '../lib/data';
     <li><strong>Key-term cards</strong> are original, written for this site and being checked by our tutor; nothing derived from Pearson's material is generated automatically.</li>
     <li><strong>Grade boundaries and exam dates</strong> are the exam boards' published figures.</li>
   </ul>
-  <h2>Who writes it</h2>
+  <h2 class="h-ico"><Icon name="users" />Who writes it</h2>
   <p>The tutoring is one-to-one and online, with Liane, a former Edexcel A-level Business examiner; see the <a href="/tutors/">tutor page</a>. The site is built and maintained by the same small team that runs <a href="https://www.alevelbiologytutor.com" rel="noopener">alevelbiologytutor.com</a>, <a href="https://www.mathsaleveltutor.com" rel="noopener">mathsaleveltutor.com</a> and <a href="https://www.alevelpsychologytutor.com" rel="noopener">alevelpsychologytutor.com</a>.</p>
-  <h2>Mistakes</h2>
+  <h2 class="h-ico"><Icon name="comment" />Mistakes</h2>
   <p>If you find one, tell us on the <a href="/report/">report a mistake</a> page; corrections usually go live the same week.</p>
 </Base>

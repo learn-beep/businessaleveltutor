@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { allQuestions, allTopics, topicByslug } from '../../lib/data';
@@ -19,10 +20,10 @@ const families = [
 <Base title="Edexcel A-level Business charts and diagrams: break-even, decision trees, critical path, supply and demand" description="Every Pearson Edexcel Business past-paper question that asks you to construct or draw a chart or diagram, by topic, with the mark scheme's own version behind the button, plus a checklist of the charts the specification expects: break-even, decision trees, critical path networks, supply and demand, stock control." context="diagrams" leadLine="Losing marks on a decision tree or a network for one wrong node? That is the quickest thing a tutor fixes.">
   <h1>Charts and diagrams</h1>
   <p>{qs.length} past-paper questions that ask you to construct, draw or complete a chart or diagram, by topic, each with the mark scheme's version behind the button. They are 4-mark questions marked point by point: correct plotting, labels and the answer read from the diagram each earn a mark, so a slip in one place does not lose everything if the working is shown.</p>
-  <h2>The charts you must be able to construct or read</h2>
+  <h2 class="h-ico"><Icon name="pen" />The charts you must be able to construct or read</h2>
   <p class="muted">A checklist of the charts and diagrams on the specification, each linked to its topic's questions. Written by the site from the specification and mark schemes; to be checked by a tutor.</p>
   <div class="table-wrap"><table><thead><tr><th>Chart or diagram</th><th>What the mark scheme looks for</th><th>Questions</th></tr></thead>
   <tbody>{families.map(([name, slug, note]) => <tr><td><a href={`/questions/${slug}/`}>{name}</a></td><td>{note}</td><td>{qs.filter((q) => q.topics.includes(slug)).length ? <a href={`#${slug}`}>{qs.filter((q) => q.topics.includes(slug)).length} here</a> : <a href={`/questions/${slug}/`}>topic page</a>}</td></tr>)}</tbody></table></div>
-  <h2>Every chart and diagram question, by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />Every chart and diagram question, by topic</h2>
   {byTopic.map(([t, x]) => <section id={t.slug}><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({x.length})</span></h3>{x.map((q) => <QuestionCard q={q} />)}</section>)}
 </Base>
